@@ -15,7 +15,7 @@ try {
     $env:TMP = $env:TEMP
     New-Item -ItemType Directory -Force -Path $env:TEMP | Out-Null
     $env:CARGO_BUILD_JOBS = '2'
-    Write-Event 'Starting desktop build version=0.5.1'
+    Write-Event 'Starting desktop build version=0.5.2-rc.1'
     $identityFile = Join-Path $root 'signing/identity.json'
     if ($CreateSigningIdentity) {
         if (Test-Path -LiteralPath $identityFile) { throw 'Signing identity already exists; no replacement performed.' }

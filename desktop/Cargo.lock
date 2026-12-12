@@ -1675,7 +1675,7 @@ dependencies = [
 
 [[package]]
 name = "kiaro-unlimited-ocr"
-version = "0.5.1"
+version = "0.5.2-rc.1"
 dependencies = [
  "chrono",
  "rfd",
