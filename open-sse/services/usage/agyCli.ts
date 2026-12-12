@@ -461,11 +461,13 @@ export async function getAgyCliUsage(
   const explicitTier = typeof settings.agyTier === "string" ? settings.agyTier : undefined;
   // OAuth-signed rows carry the raw tier (`g1-pro-tier`); the chip should read a
   // plan name instead of Unknown even when the CLI envelope omits one.
-  const plan =
+  const rawPlan =
     explicitTier ||
     (typeof settings.tier === "string" && settings.tier
       ? settings.tier.replace(/-tier$/, "").replace(/-/g, " ")
       : undefined);
+  // `g1-pro-tier` is the plan id; the badge reads better with the product name.
+  const plan = rawPlan?.replace(/^g1 /, "Google AI ");
   if (!hasUsableAgyAccountHome(connection)) {
     return cliUsageUnavailable(plan, "agy: this connection has no valid account home.");
   }

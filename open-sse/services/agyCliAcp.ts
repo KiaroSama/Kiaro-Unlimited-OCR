@@ -717,8 +717,11 @@ export class AgyAcpProcess implements BridgePeer {
     if (!this.configMethodUnsupported) {
       const offered = unadvertisedModel(this.configOptions, model);
       if (offered) {
+        // The CLI's own list is narrower than the app's: an OAuth sign-in only
+        // exposes Hydrogen whatever the plan, so "not in the list" is not the
+        // same as "not on the plan" and the text must not claim it is.
         throw new AgyTurnError(
-          `agy: this account's plan does not include ${model} (paid-plan restriction). The account offers: ${offered.slice(0, 10).join(", ")}.`,
+          `agy: the agy CLI does not offer ${model} on this connection (the Antigravity app may). The CLI offers: ${offered.slice(0, 10).join(", ")}.`,
           404,
           true
         );
