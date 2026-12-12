@@ -55,6 +55,8 @@ test.after(() => {
   else process.env.DATA_DIR = ORIGINAL_DATA_DIR;
 });
 
+const testAuthKey = `tskey-auth-${"a".repeat(10)}-${"b".repeat(13)}`;
+
 /** The exact leak shapes these routes produce in the field. */
 const LEAKS = [
   {
@@ -72,8 +74,8 @@ const LEAKS = [
   },
   {
     label: "tailscale auth key",
-    message: "tailscale up failed: invalid key tskey-auth-kMn3Qz7RtY-9fVbXsPq2LdWc",
-    secrets: ["tskey-auth-kMn3Qz7RtY-9fVbXsPq2LdWc"],
+    message: `tailscale up failed: invalid key ${testAuthKey}`,
+    secrets: [testAuthKey],
     sharedSanitizerCovers: false,
   },
   {

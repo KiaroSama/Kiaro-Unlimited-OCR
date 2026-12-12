@@ -10,7 +10,7 @@
  *
  *   - config/state paths:  `ENOENT ... open '/home/<user>/.omniroute/data/tunnels.json'`
  *   - binary paths:        `spawn /usr/local/bin/cloudflared ENOENT`
- *   - Tailscale auth keys: `invalid key tskey-auth-kMn3Qz7RtY-9fVbXsPq2LdWc`
+ *   - Tailscale auth keys: `invalid key tskey-auth-<redacted>`
  *
  * These come from child processes (`cloudflared`, `tailscale`, `tailscaled`,
  * `ngrok`) and from filesystem I/O on the operator's home directory, so the raw

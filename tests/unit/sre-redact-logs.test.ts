@@ -106,7 +106,7 @@ test("redactString: anthropic sk-ant- key is redacted", () => {
 
 test("redactString: Google AIza key is redacted", () => {
   // Total 39 chars: "AIza" (4) + 35 alnum/hyphen/underscore.
-  const key = "AIzaSyD-1234567890abcdefghijklmnopqrstu";
+  const key = "AIza" + "aB-_0".repeat(7);
   assert.equal(key.length, 39);
   const { output, counts } = redactString(`google_key=${key}`);
   assert.match(output, /\[REDACTED_API_KEY\]/);
@@ -131,14 +131,14 @@ test("redactString: github_pat_ token is redacted", () => {
 // ─── 7. AWS keys ────────────────────────────────────────────────────────────
 
 test("redactString: AKIA access key is redacted", () => {
-  const key = "AKIAEXAMPLE123456789"; // 20 chars
+  const key = "AKIA" + "TEST".repeat(4); // 20 chars
   const { output, counts } = redactString(`aws_access_key_id=${key}`);
   assert.match(output, /\[REDACTED_AWS_KEY\]/);
   assert.equal(counts.AWS_KEY, 1);
 });
 
 test("redactString: ASIA (temporary) key is redacted", () => {
-  const key = "ASIAIOSFODNN7EXAMPLE";
+  const key = "ASIA" + "TEST".repeat(4);
   const { output, counts } = redactString(`temp=${key}`);
   assert.match(output, /\[REDACTED_AWS_KEY\]/);
   assert.equal(counts.AWS_KEY, 1);
