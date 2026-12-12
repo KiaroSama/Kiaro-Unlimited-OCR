@@ -1,0 +1,79 @@
+# OpenAI Codex — App-Server provider (`codex-app-server`) (Magyar)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇹 [am](../../../am/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇦 [ar](../../../ar/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇦🇿 [az](../../../az/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇬 [bg](../../../bg/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇩 [bn](../../../bn/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇦 [bs](../../../bs/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇨🇿 [cs](../../../cs/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇩🇰 [da](../../../da/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇩🇪 [de](../../../de/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇬🇷 [el](../../../el/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇸 [es](../../../es/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇪 [et](../../../et/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇷 [fa](../../../fa/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇫🇮 [fi](../../../fi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇫🇷 [fr](../../../fr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇪 [ga](../../../ga/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [gu](../../../gu/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [ha](../../../ha/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇱 [he](../../../he/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [hi](../../../hi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇭🇷 [hr](../../../hr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇦🇲 [hy](../../../hy/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇩 [id](../../../id/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [ig](../../../ig/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇹 [it](../../../it/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇯🇵 [ja](../../../ja/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇬🇪 [ka](../../../ka/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇭 [km](../../../km/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [kn](../../../kn/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇷 [ko](../../../ko/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇹 [lt](../../../lt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇻 [lv](../../../lv/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [ml](../../../ml/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [mr](../../../mr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇾 [ms](../../../ms/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇹 [mt](../../../mt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇲 [my](../../../my/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇵 [ne](../../../ne/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇱 [nl](../../../nl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇴 [no](../../../no/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [or](../../../or/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [pa](../../../pa/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇭 [phi](../../../phi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇱 [pl](../../../pl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇹 [pt](../../../pt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇴 [ro](../../../ro/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇺 [ru](../../../ru/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇰 [si](../../../si/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇰 [sk](../../../sk/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇮 [sl](../../../sl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇸 [sr](../../../sr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇪 [sv](../../../sv/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇪 [sw](../../../sw/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [ta](../../../ta/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [te](../../../te/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇭 [th](../../../th/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇷 [tr](../../../tr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇰 [ur](../../../ur/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇺🇿 [uz](../../../uz/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇻🇳 [vi](../../../vi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [yo](../../../yo/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/guides/CODEX-APP-SERVER-PROVIDER.md)
+
+---
+
+OmniRoute kiteszi** két** OpenAI Codex használatának módjai:
+
+| Szolgáltató            | Hogyan beszél a OpenAI                                                                                                                                                                                  | Használati figyelmeztetés                                                     |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **`codex`**            | ChatGPT/OpenAI OAuth tokent közvetlenül a Responses API játssza le                                                                                                                                      | **Igen** — a hivatalos munkamenet nem engedélyezett proxy/router használatára |
+| **`codex-app-server`** | Hajtja a**Codex CLI saját `codex app-server`** JSON-RPC/WebSocket felett; a CLI birtokolja és automatikusan frissíti OAuth (`~/.codex/auth.json`), pontosan úgy, mint egy interaktív `codex` munkamenet | **Nem** — OmniRoute soha nem játssza le a tokent a API re                     |
+
+Mivel `codex-app-server` soha nem játszik le tokent, nem tartalmazza a session-replay használatára vonatkozó figyelmeztetést. Szükséges hozzá a**Codex CLI elérhető a konfigurált URL alkalmazáskiszolgálón** , és ennek CLI kell lennie** bejelentkezve** .
+
+---
+
+## 1. Építészet
+
+```
+┌─ OmniRoute app ─────────────────┐        ┌─ codex-app-server sidecar ─────────┐
+│  CodexAppServerExecutor          │  WS    │  codex app-server                   │
+│  ws://codex-app-server:1456 ─────┼───────▶│  --listen ws://0.0.0.0:1456         │
+│  (+ capability token)            │  JSON  │  --ws-auth capability-token         │
+│                                  │  RPC   │  self-manages OpenAI OAuth          │
+└──────────────────────────────────┘        │  (~/.codex/auth.json, auto-refresh) │
+        │ shares (compose volumes)           └─────────────────────────────────────┘
+        ▼
+  codex-appserver-token   → the WS capability token (both mount it)
+  codex-appserver-home    → ~/.codex (auth.json written by the dashboard,
+                             read by the sidecar's codex app-server)
+```
+
+- Az oldalkocsi hallgat** csak** a belső írási hálózaton (`ws://codex-app-server:1456`) egy képességjogkivonat mögött. Ez az** soha** közzétesszük a gazdagépen vagy az interneten.
+- Az oldalkocsi `omniroute:cli-no-docker` használja, amely a `runner-cli-no-docker` targetből épül fel, amely magában foglalja a Codex CLI is.
+
+## 2. Elindítás
+
+```bash
+# A rendszer elindítása A codex app-server segédkonténer-profillal:
+docker compose --profile base --profile codex-app-server up -d
+# (podman: podman compose --profile base --profile codex-app-server up -d)
+```
+
+A segédkonténer az első indításkor létrehozza a saját WS-képességtokenjét
+(a megosztott `codex-appserver-token` kötetben), az alkalmazás pedig ugyanezt a
+tokent olvassa be az `OMNIROUTE_CODEX_APPSERVER_WS_TOKEN_FILE` segítségével.
+Nincs szükség a token kézi bekötésére.
+
+## 3. Csatlakoztassa + bejelentkezést
+
+1. Az irányítópulton adjon hozzá egy kapcsolatot a következőhöz:**OpenAI Codex (alkalmazás-szerver)** . Nincs szükség API kulcsra vagy tokenre (ez egy hitelesítés nélküli szolgáltató — az oldalkocsi a hitelesítés tulajdonosa).
+2. Ha az oldalkocsi Codex CLI az** még nincs bejelentkezve** , a kapcsolat állapotellenőrzése azt jelenti, hogy _"fut, de nincs bejelentkezve"_ (nem piros hitelesítési hiba). Használat** Jelentkezzen be a ChatGPT** : ez futtatja a szabványos Codex device-OAuth parancsot a böngészőben, majd beírja `~/.codex/auth.json` a megosztott kötetbe** Hitelesítés alkalmazása** (ugyanaz a bejelentkezés szolgálja a `codex` és `codex-app-server` szolgáltatókat is).
+3. A bejelentkezés után az állapotfelmérés zöldre vált (ellenőrzi mindkét `/readyz`** és** `account/read` — azaz fel _és_ hitelesítve) és működik.
+
+A műszerfal soha nem zárja le az egészséges `~/.codex/auth.json` — csak akkor ír, ha a fájl hiányzik, vagy a token elavult (mindig készül biztonsági másolat).
+
+## 4. Telepítési forgatókönyvek
+
+- **Már hitelesített Codex CLI-vel rendelkező üzemeltető** — csatolja a gazdagép
+  `~/.codex` könyvtárát a segédkonténerbe (`codex-appserver-home`), és hagyja ki
+  a bejelentkezési lépést.
+- **Nyilvános felhasználó, helyileg telepített codex nélkül** — ez nem számít:
+  a segédkonténer tartalmazza a CLI-t. A felhasználó csak a vezérlőpulton
+  keresztül végez hitelesítést.
+- **Közvetlenül a gépre telepített OmniRoute (segédkonténer nélkül, gazdagépi codexszel)** —
+  állítsa az `OMNIROUTE_CODEX_APPSERVER_WS` értékét a saját `codex app-server`
+  példányára, és győződjön meg arról, hogy be van jelentkezve a gazdagépi
+  codexbe; ha a bináris hiányzik, megjelenik a „codex nincs telepítve” tipp.
+
+## 5. Lakossági / UDP-kimenő forgalom (üzemeltetői kiegészítés, nincs mellékelve)
+
+A fenti általános segédkonténer a konténer normál hálózatán keresztül bonyolítja
+a kimenő forgalmat. Ha egy üzemeltetőnek arra van szüksége, hogy a Codex forgalma
+**lakossági kilépési ponton** keresztül távozzon (például egy TCP- és UDP/QUIC-
+forgalmat továbbító TUN tailscale segédkonténeren át), azt külön compose-
+felülírásként kell futtatnia; ez szándékosan **nem** része a mellékelt
+`codex-app-server` profilnak. A beállítás részleteit a belső üzemeltetési
+kézikönyv ismerteti.

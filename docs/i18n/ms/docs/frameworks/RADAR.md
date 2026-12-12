@@ -1,0 +1,778 @@
+# Radar Free-Model Catalog (Bahasa Melayu)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../frameworks/RADAR.md) · 🇪🇹 [am](../../../am/docs/frameworks/RADAR.md) · 🇸🇦 [ar](../../../ar/docs/frameworks/RADAR.md) · 🇦🇿 [az](../../../az/docs/frameworks/RADAR.md) · 🇧🇬 [bg](../../../bg/docs/frameworks/RADAR.md) · 🇧🇩 [bn](../../../bn/docs/frameworks/RADAR.md) · 🇧🇦 [bs](../../../bs/docs/frameworks/RADAR.md) · 🇨🇿 [cs](../../../cs/docs/frameworks/RADAR.md) · 🇩🇰 [da](../../../da/docs/frameworks/RADAR.md) · 🇩🇪 [de](../../../de/docs/frameworks/RADAR.md) · 🇬🇷 [el](../../../el/docs/frameworks/RADAR.md) · 🇪🇸 [es](../../../es/docs/frameworks/RADAR.md) · 🇪🇪 [et](../../../et/docs/frameworks/RADAR.md) · 🇮🇷 [fa](../../../fa/docs/frameworks/RADAR.md) · 🇫🇮 [fi](../../../fi/docs/frameworks/RADAR.md) · 🇫🇷 [fr](../../../fr/docs/frameworks/RADAR.md) · 🇮🇪 [ga](../../../ga/docs/frameworks/RADAR.md) · 🇮🇳 [gu](../../../gu/docs/frameworks/RADAR.md) · 🇳🇬 [ha](../../../ha/docs/frameworks/RADAR.md) · 🇮🇱 [he](../../../he/docs/frameworks/RADAR.md) · 🇮🇳 [hi](../../../hi/docs/frameworks/RADAR.md) · 🇭🇷 [hr](../../../hr/docs/frameworks/RADAR.md) · 🇭🇺 [hu](../../../hu/docs/frameworks/RADAR.md) · 🇦🇲 [hy](../../../hy/docs/frameworks/RADAR.md) · 🇮🇩 [id](../../../id/docs/frameworks/RADAR.md) · 🇳🇬 [ig](../../../ig/docs/frameworks/RADAR.md) · 🇮🇹 [it](../../../it/docs/frameworks/RADAR.md) · 🇯🇵 [ja](../../../ja/docs/frameworks/RADAR.md) · 🇬🇪 [ka](../../../ka/docs/frameworks/RADAR.md) · 🇰🇭 [km](../../../km/docs/frameworks/RADAR.md) · 🇮🇳 [kn](../../../kn/docs/frameworks/RADAR.md) · 🇰🇷 [ko](../../../ko/docs/frameworks/RADAR.md) · 🇱🇹 [lt](../../../lt/docs/frameworks/RADAR.md) · 🇱🇻 [lv](../../../lv/docs/frameworks/RADAR.md) · 🇮🇳 [ml](../../../ml/docs/frameworks/RADAR.md) · 🇮🇳 [mr](../../../mr/docs/frameworks/RADAR.md) · 🇲🇹 [mt](../../../mt/docs/frameworks/RADAR.md) · 🇲🇲 [my](../../../my/docs/frameworks/RADAR.md) · 🇳🇵 [ne](../../../ne/docs/frameworks/RADAR.md) · 🇳🇱 [nl](../../../nl/docs/frameworks/RADAR.md) · 🇳🇴 [no](../../../no/docs/frameworks/RADAR.md) · 🇮🇳 [or](../../../or/docs/frameworks/RADAR.md) · 🇮🇳 [pa](../../../pa/docs/frameworks/RADAR.md) · 🇵🇭 [phi](../../../phi/docs/frameworks/RADAR.md) · 🇵🇱 [pl](../../../pl/docs/frameworks/RADAR.md) · 🇵🇹 [pt](../../../pt/docs/frameworks/RADAR.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/frameworks/RADAR.md) · 🇷🇴 [ro](../../../ro/docs/frameworks/RADAR.md) · 🇷🇺 [ru](../../../ru/docs/frameworks/RADAR.md) · 🇱🇰 [si](../../../si/docs/frameworks/RADAR.md) · 🇸🇰 [sk](../../../sk/docs/frameworks/RADAR.md) · 🇸🇮 [sl](../../../sl/docs/frameworks/RADAR.md) · 🇷🇸 [sr](../../../sr/docs/frameworks/RADAR.md) · 🇸🇪 [sv](../../../sv/docs/frameworks/RADAR.md) · 🇰🇪 [sw](../../../sw/docs/frameworks/RADAR.md) · 🇮🇳 [ta](../../../ta/docs/frameworks/RADAR.md) · 🇮🇳 [te](../../../te/docs/frameworks/RADAR.md) · 🇹🇭 [th](../../../th/docs/frameworks/RADAR.md) · 🇹🇷 [tr](../../../tr/docs/frameworks/RADAR.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/frameworks/RADAR.md) · 🇵🇰 [ur](../../../ur/docs/frameworks/RADAR.md) · 🇺🇿 [uz](../../../uz/docs/frameworks/RADAR.md) · 🇻🇳 [vi](../../../vi/docs/frameworks/RADAR.md) · 🇳🇬 [yo](../../../yo/docs/frameworks/RADAR.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/frameworks/RADAR.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/frameworks/RADAR.md)
+
+---
+
+> **Sumber kebenaran:** `src/lib/radar/`, `src/lib/db/radar.ts`, `src/app/api/radar/`
+> **Sempadan bukti perkhidmatan dihoskan:** peraturan sebelah pelayan yang diterangkan di sini telah disahkan pada
+> 2026-09-01 terhadap pelayan Radar yang sengaja dirahsiakan pada semakan tepat
+> `main@dce70f004364912f3f144cdb69f4cbcde16093ed`. Pelaksanaan itu tidak diedarkan dalam
+> repositori OSS ini; ketersediaan perkhidmatan dihoskan kekal sebagai keadaan operasi yang berasingan.
+
+Radar ialah **add-on pilihan** yang melapiskan katalog model percuma yang ditandatangani dan baru dikurasi
+di atas garis dasar keluaran (`FREE_MODEL_BUDGETS` dalam
+`open-sse/config/freeModelCatalog.data.ts`). Ia wujud kerana landskap peringkat percuma berubah
+lebih pantas daripada kekerapan keluaran — penyedia menambah, mengurangkan atau menghentikan kuota percuma
+antara keluaran, dan katalog garis dasar hanya boleh disegarkan apabila versi baharu dikeluarkan.
+
+Katalog keluaran tersedia tanpa bintang GitHub. Radar menyegarkan had dan status pada masa bacaan
+serta boleh menambah model yang baru ditemui antara keluaran. Pengendali boleh menyembunyikan dan memulihkan model secara setempat. Lihat [Peraturan gabungan tindanan pada masa bacaan](#read-time-overlay-merge-rules).
+
+---
+
+## Status penghantaran
+
+| Kawasan                | Tingkah laku klien                                                                                                                                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Katalog ditandatangani | `RADAR_ENABLED` mendedahkan Radar. Pilihan ikut serta memulakan muat turun pada bahagian pelayan dengan pengesahan Ed25519, caching setempat dan penggantian model pada masa bacaan. |
+| Pautan rujukan         | Suapan yang ditandatangani secara berasingan membekalkan pautan tetap dan kempen mengikut jadual penyegarannya sendiri.                                                              |
+| Promosi                | Suapan yang ditandatangani membekalkan halaman Promosi. Kad memaparkan jumlah, syarat, tarikh dan status pengesahan.                                                                 |
+| Intel                  | Suapan yang ditandatangani berasingan membekalkan kedudukan, kesegaran katalog dan perubahan katalog. Halaman Radar memaut ke Intel apabila cache tersedia.                          |
+| CLI                    | Perintah `omniroute radar status` dan `omniroute radar sync` menggunakan API setempat.                                                                                               |
+
+---
+
+## Pembaca pengumuman awam
+
+Pembaca pengumuman generik adalah berasingan daripada bendera ciri Radar. Laman Utama papan pemuka dan
+pemapar Changelog mengambil `news.json` awam repositori melalui `GET` biasa ke
+`NEWS_JSON_URL` (`src/shared/utils/releaseNotes.ts`). Kedua-duanya tidak menghantar tetapan Radar, gesaan,
+konfigurasi penyedia, rekod penggunaan atau keadaan penolakan setempat.
+
+`news.json` menggunakan skema v2 tertutup yang dilaksanakan oleh `parseNewsPayload()`:
+
+- `schemaVersion: 2` dan koleksi `items[]` yang terhad;
+- nilai `id` pengumuman yang stabil dan unik;
+- medan `active` dan `publishedAt` ISO yang jelas;
+- teks bahasa Inggeris yang diperlukan dengan teks setempat pilihan;
+- pautan HTTPS tanpa kelayakan pilihan dan ikon yang terdapat dalam senarai dibenarkan;
+- pemilihan aktif-terkini-dahulu, penggantian tempat jauh locale kepada bahasa Inggeris, dan penolakan setempat mengikut ID.
+
+Penghurai buat sementara waktu menerima bentuk tunggal terdahulu `{ active, title, message, ... }` supaya
+fork lama boleh berhijrah tanpa paparan Changelog yang rosak. Suapan tidak sah adalah tidak aktif. Entri pelancaran Radar
+dihantar dengan `active: false`; menukarnya kepada `true` ialah tindakan keluaran berasingan selepas gabungan dan selepas
+penggunaan, serta tidak mengubah `RADAR_ENABLED` atau pilihan ikut serta penyegerakan suapan yang bebas.
+
+### Keterukan dan tamat tempoh (v3, ikut serta)
+
+Dengan bendera ciri `ANNOUNCEMENT_SEVERITY_ENABLED` dihidupkan (dimatikan secara lalai), pembaca turut memahami
+representasi v3 saluran yang sama, diterbitkan di `public/announcements/v3.json`
+(`NEWS_V3_JSON_URL` dalam `src/shared/utils/releaseNotes.ts`). Apabila bendera dimatikan, papan pemuka hanya membaca
+`news.json`, tepat seperti di atas, dan tidak pernah meminta fail v3.
+
+`parseSeverityNewsPayload()` mengesahkan skema v3 tertutup:
+
+- `schemaVersion: 3`, medan item yang sama seperti v2, serta `severity` yang diperlukan, iaitu `info`, `warning`
+  atau `critical`, dan `expiresAt` pilihan (tarikh-masa ISO, selepas `publishedAt`);
+- entri `critical` mesti mempunyai `expiresAt`; tiada modal yang menyekat, entri kritikal ialah sepanduk yang diserlahkan dan
+  boleh ditolak;
+- had yang sama seperti v2: ID unik, pautan HTTPS tanpa kelayakan, ikon yang terdapat dalam senarai dibenarkan, teks bahasa Inggeris diperlukan.
+
+Peraturan pembacaan (`fetchNewsPayload()`, `listVisibleNews()`, `selectVisibleNews()`):
+
+- permintaan v3 ialah `GET` tanpa kelayakan dengan had bait (64 KiB) dan had masa (5 s);
+- suapan v3 yang sah adalah berkuasa, termasuk suapan kosong, jadi penarikan balik yang diterbitkan dalam v3 tidak
+  mengembalikan entri v2; fail v3 yang tidak tersedia, terlalu besar atau tidak sah akan kembali kepada `news.json`;
+- v2 dan bentuk tunggal terdahulu mengekalkan kelakuannya dan dibaca sebagai `info`;
+- entri kelihatan apabila `publishedAt <= now < expiresAt`; papan pemuka menilai semula pada detik penerbitan atau tamat tempoh
+  seterusnya (`nextNewsTransitionMs()`), jadi pengumuman terhad masa meninggalkan halaman terbuka tanpa muat semula atau permintaan baharu;
+- Laman Utama memaparkan satu pengumuman, disusun mengikut keterukan kemudian tarikh, sambil melangkau ID yang telah ditolak
+  (penolakan kekal mengikut ID); tab berita Changelog mengekalkan susunan kronologi dan menamakan keterukan setiap
+  entri.
+
+Fail v3 mesti mengekalkan ID dan keadaan pengaktifan yang sama seperti `news.json` (entri Radar kekal
+`active: false`); `tests/unit/news-feed-contract.test.ts` menetapkan perkara ini.
+
+---
+
+<a id="flag-radar_enabled-default-off"></a>
+
+## Bendera: `RADAR_ENABLED` (skrin diaktifkan secara lalai; penyegerakan memerlukan pilihan masuk)
+
+Bendera ciri `RADAR_ENABLED` memaparkan skrin Radar secara lalai
+(`src/shared/constants/featureFlags/RADAR_ENABLED.ts`, kategori `policies`,
+`defaultValue: "true"`). Muat turun suapan memerlukan persetujuan yang berasingan.
+
+**Apabila bendera dimatikan secara eksplisit:**
+
+- Bacaan dan penulisan API Radar mengembalikan `404` sebelum pengesahan, termasuk
+  titik akhir keadaan model setempat.
+- Katalog, kombinasi, tawaran dan halaman Intel Radar memaparkan `notFound()`.
+  Persediaan berpandu memaparkan mesej bahawa bendera dinyahaktifkan apabila cuba
+  memuatkan pembekal.
+- `getRadarCatalog()` (`src/lib/radar/index.ts`) mengembalikan garis dasar yang tidak diubah —
+  bilangan entri yang sama, nilai yang sama, setiap entri ditandakan dengan `origin: "baseline"` —
+  dan tidak pernah membaca cache suapan.
+- Setiap modul penyegerakan mengembalikan `{ status: "disabled" }` sebelum menghubungi perkhidmatan suapan.
+
+---
+
+## Penyegerakan data ialah pilihan ikut serta yang BERASINGAN — janji privasi
+
+Pilihan ikut serta penyegerakan disimpan dalam `radar_settings.opt_in` (`src/lib/db/radar.ts`,
+migrasi `136_radar_cache_settings.sql`). `syncRadar()` menyemak bendera dan persetujuan sebelum menghubungi perkhidmatan suapan:
+
+```
+Flag off      → { status: "disabled" }   — no network call
+Opt-in false  → { status: "opt_out" }    — no network call
+```
+
+Sebelum memilih ikut serta, penjadual kekal tidak aktif, katalog menyediakan asas keluaran,
+dan pembaca suapan menahan data serta metadata yang dicache.
+
+Apabila bendera dan pilihan ikut serta diaktifkan, penyegerakan pada bahagian pelayan memuat turun suapan Radar yang diterbitkan
+melalui HTTPS. Permintaan katalog menggunakan `x-omniroute-radar-schema: 2`. Pengendali pengehosan sendiri boleh
+menerbitkan artifak v1 yang ditandatangani secara berasingan untuk klien yang tidak menyertakan pengepala skema.
+
+Perkhidmatan suapan melihat IP sumber. Jika anda membenarkan [buka kunci Star](#star-unlock),
+OmniRoute menghantar token GitHub kepada Radar hanya untuk mengesahkan bintang tersebut. Ia menghantar pas
+yang disimpan, yang mengandungi ID pengguna dan log masuk GitHub anda, bersama setiap penyegerakan katalog,
+promosi, tawaran atau Intel. Permintaan kesihatan dan rujukan tidak membawa pas.
+
+Penyegerakan Radar tidak pernah menghantar gesaan, respons, perbualan, bukti kelayakan penyedia,
+trafik model, masa aktif, kependaman atau konfigurasi penyedia setempat. OmniRoute mengesahkan
+setiap respons suapan sebelum mencache muatannya. Lihat [Model keselamatan](#security-model).
+
+Penjadual menyemak katalog, tawaran legasi dan Intel kira-kira sekali sehari. Untuk suapan ini, versi
+yang sepadan boleh memperbaharui `fetchedAt` tanpa menggantikan muatan yang dicache.
+Rujukan dan promosi mempunyai tetingkap kesegaran enam jam. Rujukan juga boleh disegarkan semasa dibaca.
+Mematikan penyegerakan akan mengosongkan cache suapan yang ditandatangani, pas bintang dan token GitHub.
+Penggantian model setempat dikekalkan.
+
+---
+
+## Peraturan akses dan keselamatan yang dipaparkan sebelum ikut serta
+
+Papan pemuka tidak aktif memaparkan peraturan akses penyegerakan dan privasi sebelum butang ikut serta. Lihat [Buka kunci bintang](#star-unlock) untuk peraturan akses pelayan suapan.
+Promosi dengan tarikh tamat akan luput pada masa yang dibawa dalam suapan.
+
+---
+
+## Pengaktifan hujung ke hujung dan persediaan berpandu
+
+1. Buka `/dashboard/radar` dan pilih **Kekalkan katalog dikemas kini**, atau terima
+   kemas kini langsung di `/dashboard/free-tiers`. Kedua-dua tindakan menyimpan persetujuan dengan
+   `POST /api/radar/settings` dan `{ optIn: true }`.
+2. Biarkan halaman menyegerakkan katalog atau pilih **Segerakkan sekarang**, kemudian sahkan
+   versi dan masa pengambilan yang dipaparkan. `GET /api/radar/status` yang disahkan menunjukkan status ikut serta
+   dan keadaan cache bagi setiap suapan. `POST /api/radar/sync-all` boleh menyegar semula semua suapan.
+3. Buka `/dashboard/radar/setup?provider=<provider>` dan ikuti panduan persediaan penyedia. Simpan sambungan anda melalui papan pemuka Providers, kembali ke
+   Radar, dan pilih **Uji sambungan**.
+4. Buka `/dashboard/radar/combos` setelah sambungan penyedia yang serasi aktif.
+   Semak keluarga yang dicadangkan dan cipta gabungan.
+5. Muat semula Radar dan halaman persediaan untuk mengesahkan bahawa status ikut serta, katalog cache dan
+   sambungan penyedia kekal.
+
+## Pautan panel pentadbir peribadi
+
+`RADAR_ADMIN_URL` menambahkan **Pentadbir Radar ↗** secara pilihan sejurus selepas
+item Radar yang dilihat pengguna dalam bahagian bar sisi Kos. Ia sengaja tidak mempunyai nilai
+lalai: apabila pemboleh ubah itu tidak ditetapkan atau tidak sah, bar sisi statik, palet arahan,
+dan skrin penyesuaian bar sisi tidak mengandungi item pentadbir atau URL peribadi.
+
+Nilai tersebut diselesaikan pada sisi pelayan dan disampaikan melalui respons
+`GET /api/settings` yang disahkan pengurusan hanya kepada sesi papan pemuka yang disahkan, atau
+kepada pemilik gelung balik yang dipercayai semasa bootstrap tempatan tanpa log masuk. Pengesahan CLI,
+perkhidmatan dalaman dan kunci API berskop pengurusan tidak menerimanya. Pelayar mengesahkan respons
+itu sekali lagi sebelum mewujudkan pautan luaran, yang dibuka dengan `noopener noreferrer`.
+
+Gunakan URL terowong HTTPS/tailnet tanpa kelayakan. HTTP biasa hanya diterima untuk pemajuan SSH
+gelung balik seperti `http://127.0.0.1:9351`; skema lain, kelayakan terbenam, URL yang cacat, dan
+destinasi HTTP jauh gagal secara selamat dan menyebabkan navigasi tidak aktif.
+
+---
+
+## Model keselamatan
+
+### Tandatangan Ed25519 ke atas bait tepat
+
+Muatan feed ditandatangani dengan Ed25519. `verifyFeedBytes()`
+(`src/lib/radar/verify.ts`) mengesahkan tandatangan ke atas **bait respons tepat**
+yang diterima melalui rangkaian — muatan tidak pernah disiri semula sebelum pengesahan, jadi
+pengekodan semula bait demi bait tidak boleh membatalkan atau memintas pemeriksaan tandatangan
+secara senyap. Kegagalan pengesahan (`invalid_signature`) membatalkan penyegerakan sebelum muatan
+sempat dihuraikan atau dicache.
+
+### Kunci awam dipinkan + putaran kunci
+
+Kunci awam pengesahan dipinkan dalam `src/lib/radar/pinnedKeys.ts`
+(`PINNED_FEED_PUBLIC_KEYS`). Kunci yang menandatangani pada hari ini diletakkan di hadapan, dan kunci
+simpanan luar talian sudah dipinkan selepasnya, jadi putaran kunci tidak perlu menunggu keluaran klien. Feed disahkan apabila
+mana-mana kunci yang dipinkan menerima tandatangannya. Semasa putaran, kunci tandatangan baharu dialihkan ke hadapan dan
+kunci lama dikekalkan sehingga setiap feed yang dicache telah ditandatangani semula. `RADAR_FEED_PUBKEY` menggantikan keseluruhan
+tatasusunan, jadi fork tidak mewarisi kunci simpanan.
+
+### Penggantian env mesra fork
+
+Dua pemboleh ubah env membolehkan fork dan pengguna yang mengehos sendiri menghalakan klien kepada feed mereka sendiri dan bukannya
+perkhidmatan OmniRoute lalai — lihat
+[How to self-host a feed](#how-to-self-host-a-feed) di bawah:
+
+| Var                 | Tujuan                                                                                                                          |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| `RADAR_FEED_URL`    | Menggantikan URL asas feed (lalai `https://radar.omniroute.online`).                                                            |
+| `RADAR_FEED_PUBKEY` | Menggantikan kunci awam yang dipinkan (base64-DER SPKI atau PEM), menggantikan tatasusunan terbina dalam dengan satu kunci ini. |
+
+### Had versi minimum
+
+`syncRadar()` menolak feed yang dimuat turun jika `version` tidak lebih baharu secara ketat daripada
+versi yang sedang dicache (`compareVersions()`, perbandingan bertitik `YYYY.MM.DD.n`) —
+`{ status: "stale" }`. Ini menghalang titik akhir feed yang telah terjejas atau tersalah konfigurasi daripada
+mengembalikan klien kepada muatan yang lebih lama dan ditandatangani secara berbeza.
+
+### Dua tarikh, dan sebab kedua-duanya dikekalkan
+
+Feed yang dicache mengandungi dua tarikh berbeza, dan kekeliruan antara kedua-duanya ialah sebab utama kedua-duanya dikekalkan:
+
+| Medan         | Datang daripada              | Menjawab                                            |
+| ------------- | ---------------------------- | --------------------------------------------------- |
+| `generatedAt` | isi feed yang ditandatangani | berapa lama **data** itu                            |
+| `fetchedAt`   | jam pemasangan ini           | bila pemasangan ini kali terakhir mengesahkan cache |
+
+Feed yang diambil beberapa minit lalu boleh mengandungi angka yang berusia beberapa minggu, jadi `fetchedAt` sahaja tidak dapat
+memberitahu operator sama ada tindanan lebih baharu daripada garis dasar yang menjadi asasnya. Kedua-duanya
+disimpan dalam `radar_feed_cache`, dikembalikan oleh `getRadarCatalog().meta`, dan dilaporkan secara berasingan oleh `GET /api/radar/status`. Baris yang dicache sebelum lajur `generated_at`
+wujud (migrasi 163) dibaca semula sebagai `null` — perkara yang tidak diketahui kekal tidak diketahui dan bukannya
+meminjam masa pengambilan. `radar_referrals_cache` telah mengekalkan `generated_at` sendiri sejak migrasi 142.
+
+Had versi minimum di atas membandingkan `version`, bukannya mana-mana tarikh.
+
+Papan pemuka memaparkan `Last fetched`. Cache offers dan Intel hanya menyimpan
+`fetchedAt`, jadi entrinya dalam `GET /api/radar/status` tidak menyertakan `generatedAt`.
+
+### Pengesahan skema
+
+Bait yang dimuat turun dihuraikan dan disahkan terhadap `RadarFeedSchema`
+(`src/lib/radar/feedSchema.ts`, skema Zod) **selepas** pengesahan tandatangan. Ketidakpadanan skema mengembalikan `{ status: "invalid_schema" }` dan cache dibiarkan
+tanpa perubahan. Muatan yang dicache disahkan semula secara defensif pada setiap bacaan
+(`getRadarCatalog()`) — baris cache yang rosak atau disunting secara manual kembali kepada garis dasar dan bukannya disajikan.
+
+### Had saiz respons (10 MB)
+
+`syncRadar()` menguatkuasakan **had keras 10 MB** pada isi respons feed — feed yang ditandatangani ialah dokumen JSON berskala KB, jadi apa-apa yang melebihi had ini menunjukkan `RADAR_FEED_URL` yang tersalah konfigurasi atau berniat jahat (atau huluan yang menyajikan data sampah), bukannya katalog yang sah.
+Penguatkuasaan dilakukan dalam dua lapisan:
+
+1. Pemeriksaan awal `Content-Length` melangkau pembacaan isi sepenuhnya apabila
+   pengepala tersebut sudah mengisytiharkan nilai melebihi had.
+2. Pemeriksaan jumlah berjalan semasa membaca isi menguatkuasakan had walaupun apabila
+   `Content-Length` tiada atau mengecilkan saiz sebenar — pengepala itu tidak pernah
+   dipercayai secara bersendirian. Penggabungan ketulan yang dikumpulkan mengekalkan bait tepat
+   yang diperlukan untuk pemeriksaan tandatangan Ed25519 selepas itu.
+
+Melebihi had mengembalikan `{ status: "too_large" }` dan membiarkan cache tanpa perubahan,
+mengikuti corak tidak merosakkan yang sama seperti setiap kegagalan penyegerakan lain
+(`invalid_signature`, `invalid_schema`, `stale`).
+
+---
+
+## Peringkat: `community` dan `live`
+
+Skema katalog menerima `community` dan `live`. Suapan lama masih boleh menyediakan
+petikan `community`. Apabila penguatkuasaan bintang aktif, permintaan kepada suapan
+langsung memerlukan pas yang sah. Jika perkhidmatan menolak permintaan kerana tiada pas
+yang sah, penyegerakan boleh mengembalikan `star_required` dan mengekalkan cache sedia ada.
+
+### Cara OmniRoute membaca peringkat yang disediakan
+
+`syncRadar()` menerima `community` atau `live` daripada pengepala respons
+`x-omniroute-feed-tier`. Jika pengepala tiada atau tidak sah, ia menggunakan medan
+`tier` dalam badan yang ditandatangani. OmniRoute menyimpan nilai yang telah diselesaikan
+dalam cache dan memaparkannya pada papan pemuka.
+
+## Nyahkunci bintang
+
+Suapan `GET /health` melaporkan `starGate` dengan `mode` (`off` atau `enforce`) dan
+`enforceAfter` (cap masa atau `null`). Pintu ini kini `off`. Akses hanya berubah
+apabila pelayan suapan menetapkan `mode` kepada `enforce` dan sebarang cap masa
+`enforceAfter` telah dicapai. Dengan `enforceAfter` ditetapkan kepada `null`,
+penguatkuasaan bermula serta-merta.
+
+Sebaik sahaja penguatkuasaan bermula, kemas kini katalog langsung, promosi, tawaran
+dan Intel memerlukan bintang pada [repositori GitHub OmniRoute](https://github.com/cheaper-inference/OmniRoute).
+Halaman awam, jumlah katalog dan metodologi, rujukan, serta kesihatan suapan boleh
+diakses tanpa bintang. Katalog keluaran juga kekal tersedia. Penghalaan,
+`/v1/models`, dan `auto` menggunakan katalog keluaran.
+
+### Memberi kuasa dan mengesahkan
+
+1. Pilih **Unlock with GitHub** pada papan pemuka Radar atau Free Tiers apabila
+   kad nyahkunci muncul. Dalam terminal, jalankan `omniroute radar star`.
+2. Masukkan kod yang dipaparkan di [github.com/login/device](https://github.com/login/device)
+   dan beri kuasa kepada peranti tersebut. Aliran peranti GitHub tidak meminta
+   sebarang skop OAuth.
+3. OmniRoute menghantar token kepada pelayan suapan Radar. Radar menyemak bintang
+   anda dan mengembalikan pas yang ditandatangani. Papan pemuka cuba semula
+   penyegerakan apabila semakan berjaya dan penyegerakan didayakan. Jika Radar
+   tidak menemui bintang tersebut, bintangkan repositori itu dan pilih **Check again**
+   atau gunakan `--recheck` untuk menggunakan semula token yang disimpan.
+
+OmniRoute memanggil `POST https://github.com/login/device/code` untuk meminta kod dan
+`POST https://github.com/login/oauth/access_token` untuk mengundi token. Radar
+mengendalikan semakan bintang repositori pada pelayan suapannya. Semasa penyegerakan,
+OmniRoute cuba memperbaharui pas yang hampir tamat tempoh atau selepas suapan
+melaporkan bahawa pas tersebut telah tamat tempoh.
+
+### Penyimpanan dan pengalihan keluar
+
+OmniRoute menyimpan pas, token GitHub, log masuk dan tamat tempoh pas dalam jadual
+SQLite setempat `radar_settings`. Ia menyulitkan pas dan token ketika tidak
+digunakan apabila `STORAGE_ENCRYPTION_KEY` dikonfigurasikan. Tanpa kunci tersebut,
+ia menyimpannya sebagai teks biasa. Pelayan suapan tidak menyimpan token atau pas.
+
+Untuk mengalih keluar pemberian kuasa, jalankan `omniroute radar star --forget`,
+atau hantar `DELETE /api/radar/star` yang disahkan kepada papan pemuka. Kedua-duanya
+memadamkan pas dan token yang disimpan, bersama-sama log masuk dan tamat tempoh pas.
+Mematikan penyegerakan Radar turut memadamkannya.
+
+### Pilihan CLI
+
+| Pilihan     | Tingkah laku                                               |
+| ----------- | ---------------------------------------------------------- |
+| `--status`  | Paparkan status nyahkunci semasa.                          |
+| `--forget`  | Padamkan pemberian kuasa setempat.                         |
+| `--recheck` | Sahkan bintang sekali lagi dengan token yang disimpan.     |
+| `--json`    | Tulis hasil sebagai JSON. Hantar gesaan peranti ke stderr. |
+
+Gunakan salah satu daripada `--status`, `--forget`, atau `--recheck` bagi setiap
+seruan. `--json` boleh digabungkan dengan mana-mana pilihan tersebut.
+
+### Laluan papan pemuka setempat
+
+Laluan ini memerlukan pengesahan dan tanda `RADAR_ENABLED` yang didayakan.
+
+| Kaedah   | Laluan                    | Tingkah laku                                                 |
+| -------- | ------------------------- | ------------------------------------------------------------ |
+| `POST`   | `/api/radar/star/start`   | Mulakan pemberian kuasa peranti dan kembalikan kod pengguna. |
+| `POST`   | `/api/radar/star/poll`    | Undi pemberian kuasa dan sahkan bintang.                     |
+| `POST`   | `/api/radar/star/recheck` | Sahkan bintang menggunakan token yang disimpan.              |
+| `DELETE` | `/api/radar/star`         | Padamkan pemberian kuasa yang disimpan.                      |
+
+## Peraturan cantuman tindanan masa bacaan
+
+`applyFeed()` (`src/lib/radar/applyFeed.ts`) mencantumkan suapan cache **di atas**
+garis dasar statik pada **masa bacaan**, di dalam `getRadarCatalog()`. Tatasusunan garis dasar
+(`FREE_MODEL_BUDGETS`) tidak pernah diubah — `MergedEntry[]` dikira semula pada setiap panggilan.
+
+Empat peraturan, mengikut keutamaan:
+
+1. **Suapan tidak pernah menimpa penggantian setempat.** Bagi setiap medan: jika operator telah
+   menyesuaikan medan pada sesuatu entri (peta `localOverrides`, dengan kunci `provider:modelId`),
+   nilai suapan untuk medan khusus itu akan dilangkau — nilai operator diutamakan.
+2. **`enabled: false` menyahaktifkan entri, bersama asalnya.** Entri suapan yang mematikan
+   sesuatu entri menetapkan `enabled: false` dan `disabledBy: "radar"` pada hasil cantuman,
+   supaya UI dapat menerangkan _sebab_ entri berubah daripada tersedia kepada dinyahaktifkan.
+3. **Entri yang ditambahkan pengguna dan tiada dalam suapan kekal tanpa perubahan.** Entri yang
+   hanya wujud dalam garis dasar (atau ditambahkan secara setempat) dan tiada entri suapan yang
+   sepadan akan diteruskan tanpa perubahan.
+4. **Entri yang ditombstone tidak akan dihidupkan semula.** Jika operator memadamkan sesuatu
+   entri secara jelas (set `tombstones`), suapan yang menambahkan semula `provider:modelId` itu
+   dalam versi kemudian tidak akan mengembalikannya.
+
+Medan yang boleh disunting dan tombstone disimpan dalam
+`radar_local_model_state` (migrasi `153_radar_local_model_state.sql`). Penyesuai DB awam
+(`src/lib/db/radar.ts`) menukar baris tersebut kepada peta `localOverrides` dan set `tombstones`
+yang digunakan oleh `applyFeed()`; pengeluaran `getRadarCatalog()` memuatkan keadaan itu selepas
+gerbang bendera, cache dan skema diluluskan. Hanya `displayName` dan `enabled` boleh disunting
+oleh operator. Identiti penyedia/model, asal suapan, kuota, keupayaan, ToS dan data persediaan
+tidak boleh ditulis melalui permukaan ini.
+
+Papan pemuka mendedahkan empat tindakan setempat:
+
+- **Edit** mengubah nama paparan setempat dan keadaan didayakan.
+- **Reset local changes** mengosongkan kedua-dua medan yang boleh disunting tanpa mengubah tombstone.
+- **Hide** mencipta tombstone, supaya kemas kini suapan kemudian tidak dapat mencipta semula baris tersebut.
+- **Restore** membuang tombstone; sebarang penggantian yang disimpan secara berasingan kekal berkuat kuasa.
+
+Suapan `enabled: false` kekal sebagai pengecualian keselamatan: ia mengatasi
+`enabled: true` setempat yang lapuk, memastikan entri cantuman dinyahaktifkan dan
+merekodkan `disabledBy: "radar"`.
+
+Penerbitan katalog menggunakan `schemaVersion: 2`. `contextWindow` dan setiap satu daripada
+`tools`, `vision` dan `thinking` masing-masing ialah `number | null` / `boolean | null`:
+`null` bermaksud tidak diketahui, manakala `false` bermaksud sumber penyedia rasmi yang
+disahkan D16 menyatakan secara jelas bahawa keupayaan itu tiada. Bendera daftar/model-spec
+OmniRoute dalaman tidak pernah dinaikkan secara langsung menjadi fakta suapan. Klien masih
+menerima snapshot v1; kerana pembina lama menggunakan `false` sebagai pemegang tempat bagi
+ketiadaan, `false` v1 dinormalkan kepada tidak diketahui manakala `true` v1 kekal sebagai fakta.
+Versi skema yang tidak diketahui gagal secara tertutup dan cache sah terakhir kekal tersedia.
+Setiap model v2 dengan konteks/keupayaan bukan null mesti membawa
+`metadataEvidenceUrls[]` HTTPS tanpa kelayakan; jika tidak, pengesahan skema gagal dan cache
+tidak digantikan. Jadual katalog memaparkan ketiga-tiga keadaan sebagai `✓`, `✕` dan `?`.
+
+### Gabungan berpandu dan akses MCP
+
+Nilai `familyId` yang disahkan kekal melalui tindanan masa bacaan dan memacu modul tulen
+`buildRadarComboSuggestions()` (`src/lib/radar/comboSuggestions.ts`). Sesuatu keluarga hanya
+dicadangkan apabila sekurang-kurangnya dua penyedia berbeza mempunyai sambungan aktif dan
+mendedahkan ID model terpilih yang tepat. Model yang dinyahaktifkan, penyedia tidak aktif, ID
+model yang tiada, keluarga tunggal dan padanan alias/prefiks yang samar akan gagal secara
+tertutup. Cadangan menggunakan strategi `priority` sedia ada, dengan susunan belanjawan
+bulanan berulang terbesar dahulu; UI hanya menciptanya melalui `POST /api/combos`.
+
+UI berpandu berada di `/dashboard/radar/combos`. Ia hanya membaca titik akhir setempat
+`GET /api/radar/catalog` dan `GET /api/combos/builder/options`. Ia tidak pernah mencetuskan
+penyegerakan Radar, membaca kelayakan penyedia atau menulis terus ke pangkalan data gabungan.
+
+Klien MCP boleh membaca unjuran setempat yang sama dengan `omniroute_radar_catalog`
+(`read:radar`). Penapis pilihan `provider`, `familyId` dan `enabledOnly` dinilai selepas satu
+bacaan setempat `GET /api/radar/catalog`. Output tertutupnya merangkumi metadata katalog
+serta penyedia/model, nama paparan, `familyId`, kuota, keupayaan, keadaan didayakan, asal
+dan `disabledBy`; URL persediaan, langkah, sambungan, alamat e-mel, kunci dan data rujukan
+tidak pernah dikembalikan. Alat ini hanya baca dan tidak pernah memanggil `/api/radar/sync`.
+Apabila suapan cache lebih lama daripada katalog yang dipasang, `meta.olderThanRelease` ialah
+`true` dan alat ini mengembalikan model daripada katalog yang dipasang dengan penggantian
+setempat dan tombstone diterapkan.
+
+### Penanda asal
+
+Setiap entri cantuman membawa medan `origin` yang dipaparkan UI sebagai lencana:
+
+- `"baseline"` — tidak berubah daripada katalog keluaran statik.
+- `"radar"` — satu atau lebih medan telah disegarkan oleh suapan.
+- `"local"` — operator mempunyai sekurang-kurangnya satu penggantian setempat pada entri ini
+  (penggantian setempat sentiasa mengatasi suapan mengikut peraturan 1, tanpa mengira perkara
+  yang dinyatakan oleh suapan).
+
+---
+
+## Permukaan tempatan — jangan sekali-kali menjadi proksi suapan
+
+Keluarga laluan Radar tempatan di bawah menyokong UI di bawah `src/app/api/radar/`:
+
+| Laluan                                | Kaedah | Tujuan                                                                                                                                         |
+| ------------------------------------- | ------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/api/radar/catalog`                  | GET    | Mengembalikan katalog yang digabungkan (`getRadarCatalog()`) daripada cache tempatan.                                                          |
+| `/api/radar/sync`                     | POST   | Mencetuskan `syncRadar()` pada sisi pelayan; mengembalikan status yang terhasil.                                                               |
+| `/api/radar/settings`                 | GET    | Mengembalikan `{ optIn }`.                                                                                                                     |
+| `/api/radar/settings`                 | POST   | Menetapkan pilihan ikut serta daripada `{ optIn: boolean }`.                                                                                   |
+| `/api/radar/referrals`                | GET    | Mengembalikan `{ fixed, campaigns, tier }` daripada cache tempatan — lihat [Pautan rujukan](#referral-links-free-credits) di bawah.            |
+| `/api/radar/promotions`               | GET    | Mengembalikan `{ promotions, meta }` daripada cache promosi tempatan.                                                                          |
+| `/api/radar/promotions/sync`          | POST   | Menjalankan `syncRadarPromotions()` pada sisi pelayan apabila pengguna telah ikut serta.                                                       |
+| `/api/radar/promotions/{id}/feedback` | POST   | Menghantar undian tanpa nama `works` atau `ended` apabila pengguna telah ikut serta dalam penyegerakan Radar.                                  |
+| `/api/radar/offers`                   | GET    | Mengembalikan entri aktif daripada cache tawaran legasi.                                                                                       |
+| `/api/radar/offers/sync`              | POST   | Menjalankan `syncRadarOffers()` pada sisi pelayan apabila pengguna telah ikut serta.                                                           |
+| `/api/radar/intel`                    | GET    | Mengembalikan Intel tempatan yang disahkan serta metadata cachenya.                                                                            |
+| `/api/radar/intel/sync`               | POST   | Mencetuskan `syncRadarIntel()` pada sisi pelayan apabila pengguna telah ikut serta.                                                            |
+| `/api/radar/status`                   | GET    | Mengembalikan status tetapan/cache tempatan baca sahaja untuk katalog, rujukan, tawaran dan Intel, tanpa rahsia.                               |
+| `/api/radar/sync-all`                 | POST   | Menjalankan penyegerakan pada sisi pelayan untuk katalog, rujukan, tawaran legasi, promosi dan Intel. Mengembalikan status bagi setiap suapan. |
+| `/api/radar/local-model-state`        | GET    | Menyenaraikan penggantian dan batu nisan yang disimpan untuk kawalan sunting/pulihkan.                                                         |
+| `/api/radar/local-model-state`        | PATCH  | Menetapkan atau mengosongkan medan penggantian `displayName`/`enabled` yang disahkan.                                                          |
+| `/api/radar/local-model-state`        | PUT    | Mencipta atau mengalih keluar batu nisan dengan `{ provider, modelId, tombstoned }`.                                                           |
+| `/api/radar/local-model-state`        | DELETE | Mengosongkan medan penggantian yang boleh disunting sambil mengekalkan sebarang batu nisan.                                                    |
+
+Pelayar berkomunikasi dengan pelayan OmniRoute tempatan. Muat turun suapan dijalankan pada sisi pelayan dalam
+`src/lib/radar/sync.ts`, `referralsSync.ts`, `offersSync.ts`, `promotionsSync.ts`, dan
+`intelSync.ts`.
+
+Semua titik akhir Radar mengembalikan `404` apabila `RADAR_ENABLED` dimatikan (lihat
+[Flag](#flag-radar_enabled-default-off) di atas), dan merutekan respons ralat melalui
+`buildErrorBody()`/`sanitizeErrorMessage()` mengikut peraturan sanitasi ralat seluruh repositori
+(`docs/security/ERROR_SANITIZATION.md`).
+
+### Pengesahan
+
+Semua titik akhir Radar memerlukan pengesahan melalui `isAuthenticated()`
+(`src/shared/utils/apiAuth.ts`) — kuki sesi papan pemuka atau
+kunci API berskop pengurusan, iaitu get yang sama yang melindungi bahagian lain `/api/settings/*`. Semakan `404`
+apabila flag dimatikan sentiasa dijalankan **sebelum** semakan pengesahan, jadi pemasangan dengan `RADAR_ENABLED`
+dimatikan kekal sama dari segi bait (tiada gesaan pengesahan hanya untuk mengetahui bahawa permukaan tersebut tidak wujud);
+setelah flag dihidupkan, permintaan tanpa pengesahan mendapat `401` sebelum sebarang bacaan atau penulisan DB.
+
+`GET /api/free-tier/summary` menyediakan katalog peringkat percuma yang digunakan oleh papan pemuka.
+Tindanan Radar semasa tersedia kepada setiap pemanggil. Katalog keluaran digunakan sebagai
+sandaran apabila tindanan semasa tidak tersedia.
+Jumlah sedia ada dan `perModel` mematuhi `?excludeTosAvoid=1`. Penggunaan
+instance dan token yang berbaki hanya tersedia dengan pengesahan.
+
+- `source` memberikan `kind` katalog (`release` atau `radar`), `version`,
+  `generatedAt`, dan `servedAt` dalam UTC. Untuk keluaran, `version` ialah `null` dan
+  `generatedAt` ialah tarikh penyusunan katalog keluaran.
+- `realTokens` mengira token berulang yang layak, dengan setiap kuota dikongsi dikira sekali,
+  tidak termasuk entri ToS-`avoid`. `socialGatedTokens` melaporkan jumlah berasingan
+  yang berada di sebalik gerbang sosial. Kedua-duanya menggunakan katalog yang disiarkan dan
+  menggunakan peraturan tajuk utama awam tanpa mengira penapis pertanyaan.
+- `rowSum` mengandungi kaedah `row-sum-v1`, `liveTokens`, `retiredTokens`,
+  `totalTokens`, dan `retiredShare`. Ia menjumlahkan kuota berulang mengikut baris,
+  termasuk tawaran berakhir yang layak. `rowSumSource` mengenal pasti suapan atau pengiraan keluaran.
+  Kaedah suapan yang tiada atau tidak disokong menggunakan pengiraan keluaran. Klien
+  hendaklah memaparkan jumlah baris bersama `realTokens` hanya apabila `rowSumSource`
+  sepadan dengan `source.kind`.
+- `priceReference` ialah `{ yearlyUsd, lifetimeUsd, checkedAt }` apabila suapan Radar yang disiarkan
+  menyertakan rujukan yang sah. Jika tidak, nilainya ialah `null`. `checkedAt` menggunakan
+  `YYYY-MM-DD`.
+- Setiap baris `perModel` menyertakan `inRelease` untuk keahlian dalam katalog model percuma
+  yang dihantar dan `routable` untuk keahlian penyedia dalam pendaftaran setempat.
+- `activePromotions` melaporkan `{ tokens, count, nextExpiry, asOf }` daripada cache promosi setempat. Ia ialah
+  `null` apabila Radar dilumpuhkan atau cache tidak tersedia. Peraturan kelayakan disenaraikan di bawah [Promosi](#promotions).
+
+### Cara menghantar prospek promosi
+
+Gunakan [borang prospek promosi Radar di GitHub](https://github.com/cheaper-inference/OmniRoute/issues/new?template=promotion_lead.yml)
+untuk memberitahu kami tentang tawaran penyedia. Masukkan nama penyedia, pautan tawaran di laman mereka sendiri, dan
+perkara yang termasuk dalam tawaran itu. Jika penyedia tidak mempunyai halaman tawaran, pautkan ke halaman utama mereka dan terangkan
+di mana anda melihat tawaran itu dalam butiran.
+
+Tambahkan tarikh tamat jika anda mengetahuinya, tempat anda melihat tawaran itu, dan pautan sumber berasingan jika anda
+mempunyainya. Lengkapkan kedua-dua pengesahan. Kotak pilihan ganjaran adalah pilihan.
+Medan pautan rujukan dan terma program rujukan kedua-duanya adalah pilihan dan awam.
+
+Seseorang menyemak setiap prospek sebelum sebarang tawaran diterbitkan.
+
+### Dasar kelab tawaran
+
+1. Sesuatu kiriman ialah prospek, bukan bukti. Kami menyemak setiap tawaran sebelum memasukkannya ke dalam senarai. Jika kami menemuinya di laman milik penyedia sendiri, ia mendapat lencana "Disahkan" dan tarikh kami menyemaknya. Jika kami tidak menemuinya di sana, ia masih boleh dimasukkan ke dalam senarai, ditandakan sebagai tidak disahkan.
+2. Perkara yang diterima: kredit pendaftaran, kredit berulang, promosi terhad masa, model yang percuma untuk tempoh terhad, bonus daripada program rujukan rasmi penyedia, dan tawaran yang kami runding sendiri.
+3. Perkara yang tidak pernah diterima: kod pihak ketiga, kunci dikongsi, pautan dipendekkan, pautan di luar domain penyedia, helah berbilang akaun, kelompongan pengebilan, tawaran "sambungkan dompet anda", dan apa-apa yang memerlukan perisian pihak ketiga. Hanya tawaran sebenar. Tiada helah.
+4. Sesetengah pautan ialah pautan rujukan. Kebanyakannya milik kami. Jika anda mencadangkan tawaran yang kami luluskan dan menghantar pautan rujukan anda sendiri bersamanya, kami memaparkan pautan anda pada tawaran itu selama 7 hari, selagi terma program membenarkan penyiaran awam. Selepas itu, tawaran tersebut kembali kepada pautan kami atau halaman rasmi. Setiap pautan rujukan menyatakan "Pautan rujukan" di sebelah butang, dengan pautan rasmi di sebelahnya. Kami hanya menyenaraikan program rujukan yang terma-terma mereka membenarkan penyiaran awam.
+5. Promosi tidak mengubah angka token percuma kami. Semasa promosi aktif, ia dipaparkan sebagai tambahan berlabel di atas angka rasmi, dan hilang apabila promosi tamat. Hanya promosi yang dinyatakan oleh penyedia dalam bentuk token dikira sebagai tambahan itu. Kredit dolar kekal dalam dolar.
+6. Bot hanya mencari tawaran. Seseorang meluluskan setiap tawaran, satu demi satu. Bot hanya mengalih keluar tawaran apabila ia tamat tempoh atau apabila halaman yang kami semak tidak tersedia dua kali berturut-turut.
+7. Secara lalai, kami tidak menyimpan nama, nama pengguna atau teks daripada orang yang menghantar prospek. Mahukan ganjaran? Tandakan kotak dalam borang prospek, tambahkan pautan rujukan anda, atau kedua-duanya. Orang pertama yang menghantar tawaran yang ternyata sah akan menerima ganjaran sebaik sahaja tawaran itu disiarkan. Pautan rujukan yang anda hantar kekal pada tawaran selama 7 hari (lihat perkara 4), dan apa sahaja bayaran program untuk pendaftaran melaluinya akan diberikan kepada anda. Kedua-dua medan rujukan adalah awam, seperti bahagian lain dalam isu tersebut.
+8. Sesiapa sahaja boleh menandakan tawaran sebagai "Berfungsi" atau "Tamat". Kiraan dipaparkan pada kad dan bermula semula setiap kali kami menyemak tawaran itu semula. Tiga atau lebih undian "Tamat", yang mengatasi undian "Berfungsi", akan memindahkan tawaran itu ke hadapan dalam semakan kami dan menambah nota "Kami sedang menyemak". Undian tidak akan mengalih keluar tawaran. Kami tidak menyimpan maklumat tentang siapa yang mengundi. Undian hanya menyimpan ID yang diacak, dan had anti-penyalahgunaan menyimpan bentuk alamat IP anda yang diacak selama 10 minit.
+
+## Promosi
+
+Buka **Promosi** dalam Radar untuk melihat tawaran daripada suapan `GET /v1/promotions/latest`
+yang ditandatangani. Halaman papan pemuka ialah `/dashboard/radar/offers`. Halaman ini menyembunyikan
+entri selepas waktu tamatnya dan memaparkan tarikh mula serta tamat apabila suapan membekalkannya.
+
+Setiap kad menyenaraikan syarat, termasuk sekatan seperti kad atau nombor telefon yang diperlukan.
+Tawaran yang hanya tersedia dalam alat penyedia akan membawa lencana **Hanya dalam alat**.
+Kad memaparkan **Disahkan pada halaman penyedia** atau **Tidak disahkan** berdasarkan `verified`.
+Tarikh semakan dipaparkan secara berasingan selepas **Disemak pada halaman penyedia pada** atau
+**Disemak secara manual pada**, bergantung pada kaedah semakan.
+Kredit yang dinyatakan dalam dolar dipaparkan dalam dolar.
+Apabila kad mempunyai pautan rujukan, **Pautan rujukan** muncul di sebelah **Daftar**.
+Pautan **Halaman rasmi (tanpa rujukan)** terletak di sebelahnya.
+
+Pelayar membaca `GET /api/radar/promotions` untuk memuatkan cache setempat. Pelayar boleh meminta
+penyegaran melalui `POST /api/radar/promotions/sync`. `syncRadarPromotions()` memuat turun
+suapan selepas persetujuan diberikan dan mengesahkan tandatangan sebelum menghuraikan serta menyimpan
+muatan dalam cache. Penjadual setiap jam menyegarkan cache promosi apabila cache itu sekurang-kurangnya
+berusia enam jam. Versi suapan yang sama mengemas kini masa pengambilan. Penyegaran yang gagal
+membiarkan cache tersedia.
+
+`GET /api/free-tier/summary` mengira promosi aktif secara berasingan dalam `activePromotions`.
+Tawaran layak jika ia telah bermula, mempunyai tarikh tamat pada masa hadapan, menyediakan token API, dan
+tidak mempunyai sekatan. Jumlah tersebut menerima amaun token harian, bulanan dan sekali sahaja.
+Amaun harian menggunakan 30 hari. Bagi setiap penyedia, jumlah tersebut mengambil amaun layak yang
+terbesar. Kedua-dua status pengesahan boleh melayakkan tawaran. Angka berulang, `rowSum`, dan
+`socialGatedTokens` dikira daripada katalog peringkat percuma.
+
+---
+
+## Intel Radar, lencana penyokong dan CLI
+
+Intel ialah artifak bertandatangan di `GET /v1/intel/latest`. `RadarIntelFeedSchema` tertutup hanya menerima
+kedudukan ELO milik Radar yang diterbitkan oleh kurator persendirian berdasarkan perbandingan yang disahkan, serta
+delta umur/kiraan katalog berfakta yang diperoleh daripada petikan katalog bertandatangan. Metodologi ditetapkan pada
+penarafan awal 1000 dan K=32. Kedudukan kosong adalah sah apabila tiada perbandingan disahkan; klien tidak pernah
+menjana kedudukan sendiri.
+
+`syncRadarIntel()` memuat turun suapan awam selepas persetujuan ikut serta dan mengesahkan bait respons yang tepat
+dengan Ed25519 sebelum pengesahan skema. Versi yang lebih baharu menggantikan petikan setempat, manakala versi yang
+sama hanya mengemas kini masa pengambilannya. `404` daripada huluan mengembalikan `{ status: "unpublished" }` dan
+mengosongkan cache Intel. Ralat HTTP lain mengekalkan cache. Halaman utama Radar memaparkan pautan Intel apabila
+status setempat melaporkan cache yang tersedia. Membuka `/dashboard/radar/intel` secara terus memaparkan keadaan
+kosong apabila tiada petikan tersedia.
+
+Lencana `radar-supporter` mengiktiraf penyokong awal Radar. Anugerah sedia ada kekal direkodkan. Penyegerakan Radar
+tidak lagi mengeluarkan lencana tersebut.
+
+CLI mendedahkan `omniroute radar status` dan `omniroute radar sync`. Kedua-duanya berkomunikasi dengan API OmniRoute
+setempat. `status` membaca `GET /api/radar/status`. `sync` menghantar satu `POST /api/radar/sync-all` dan mencetak
+hasil bagi setiap suapan.
+
+---
+
+## Pautan rujukan (kredit percuma)
+
+Radar menyegerakkan pautan rujukan daripada suapan kendiri `GET /v1/referrals/latest`
+mengikut jadualnya sendiri. Suapan ini terbuka tanpa bintang GitHub.
+
+```ts
+// Badan respons GET /v1/referrals/latest (ditandatangani Ed25519, kunci dipinkan yang
+// sama seperti suapan katalog):
+{
+  feed: "omniroute-radar-referrals",
+  schemaVersion: 1,
+  generatedAt: string,           // ISO — deterministik: max(updatedAt) merentas pautan
+                                  // rujukan, jadi dua permintaan yang sama menghasilkan bait
+                                  // bertandatangan/tandatangan yang sama tepat
+  referrals: {
+    fixed: RadarReferralWithDisclosure[],
+    campaigns: RadarReferralWithDisclosure[],
+  },
+}
+// RadarReferralWithDisclosure melanjutkan RadarReferral dengan medan pendedahan pilihan.
+```
+
+Badan tersebut tidak membawa medan `tier`. Pengepala respons `x-omniroute-feed-tier` ialah
+sumber untuk peringkat yang disediakan
+(`referralsSync.ts::syncRadarReferrals`); pengepala yang tiada/tidak dikenali merendahkan
+peringkat kepada `"community"`, iaitu andaian dengan keistimewaan paling rendah.
+`RadarReferralsFeedSchema`
+(`src/lib/radar/referralsFeedSchema.ts`) mengesahkan keseluruhan badan. Kedua-dua senarai menggunakan
+`RadarReferralWithDisclosureSchema`, yang melanjutkan `RadarReferralSchema` dengan medan
+`officialUrl`, `userBenefit`, `projectBenefit`, dan `termsUrl` yang pilihan. Penghurai
+mengabaikan medan pilihan yang cacat dan mengekalkan bahagian lain entri tersebut. Setiap URL
+rujukan mesti menggunakan HTTPS.
+
+Medan `referrals` LAMA yang dibenamkan dalam katalog pada `RadarFeedSchema`
+(`feedSchema.ts`) dikekalkan untuk keserasian ke belakang dengan suapan katalog yang telah
+dicache, tetapi `getRadarReferrals()` tidak lagi membacanya — lihat [Accessor](#accessor) di bawah.
+
+### Penyegerakan
+
+`syncRadarReferrals()` (`src/lib/radar/referralsSync.ts`) ialah SATU-SATUNYA modul yang
+menyentuh rangkaian untuk rujukan, dengan mencerminkan kontrak `syncRadar()` tepat seperti
+berikut: flag dimatikan → `disabled`; opt-in false → `opt_out`; memuat turun
+`${RADAR_FEED_URL}/v1/referrals/latest`
+(ambil alih fork `RADAR_FEED_URL`/`RADAR_FEED_PUBKEY` yang sama seperti katalog), mengesahkan
+tandatangan Ed25519 terhadap bait respons yang tepat (`verifyFeedBytes`), mengesahkan
+terhadap `RadarReferralsFeedSchema`, dan mencache ke dalam jadual
+`radar_referrals_cache` (migrasi `142_radar_referrals_cache.sql`) — jadual yang berasingan
+sepenuhnya daripada `radar_feed_cache` katalog. Had respons 10 MB dan had bawah
+`generatedAt` menolak suapan masuk yang lebih lama daripada yang dicache, bagi melindungi
+daripada main semula artifak bertandatangan yang lebih lama. Cap masa yang sama diterima:
+pelayan sengaja memberikan varian rujukan komuniti dan langsung `generatedAt` deterministik
+yang sama, jadi muatan bertandatangan dan peringkat yang disediakan boleh berubah tanpa set
+pautan asas berubah. Tidak pernah melontarkan pengecualian — sentiasa mengembalikan objek
+status; ralat tidak pernah membawa surih tindanan dalam `reason`.
+
+Dua pencetus memastikan cache rujukan sentiasa dikemas kini, kedua-duanya bebas daripada
+kekerapan 24 jam katalog sendiri:
+
+- **Penyegerakan semasa bacaan** — selepas opt-in, `GET /api/radar/referrals` memanggil
+  `syncRadarReferrals()` secara sebaris apabila cache tiada atau telah berusia sekurang-kurangnya
+  `REFERRALS_STALE_MS` (6j, `shouldSyncReferralsOnRead()`), sebelum respons disediakan. Inilah
+  yang menjadikan pautan tetap "sentiasa terkini" untuk pemuatan papan pemuka seterusnya,
+  tanpa menunggu pemasa latar belakang.
+- **Penyegerakan sisi penjadual** — `radarSchedulerTick()` (`scheduler.ts`) menilai
+  kekusangan rujukan secara bebas pada detik setiap jam yang sama yang digunakan untuk katalog,
+  lalu memanggil `syncRadarReferrals()` apabila tiba masanya. Ini berjalan tanpa mengira sama
+  ada katalog itu sendiri perlu disegerakkan pada detik tersebut, dan tidak pernah menjejaskan
+  bentuk `RadarTickResult` (kesan sampingan usaha terbaik sahaja, ditelan apabila berlaku ralat).
+
+### Accessor
+
+`src/lib/radar/index.ts` mengeksport dua accessor baca sahaja. Accessor tersebut
+mengembalikan hasil kosong apabila flag dimatikan, penyegerakan tiada persetujuan, atau cache
+tiada atau tidak sah.
+
+- `getRadarReferrals()` membaca pautan tetap dan kempen daripada `radar_referrals_cache`
+  lalu mengesahkannya dengan `RadarReferralsFeedSchema`. `filterLiveCampaigns()` mengekalkan
+  kempen tanpa tarikh tamat dan kempen yang `validUntil`-nya berada pada masa hadapan. Kempen
+  dikeluarkan daripada respons pada waktu tamatnya.
+- `getDefaultReferralFor(provider)` → rujukan `fixed` dengan `isDefault: true` untuk
+  pembekal tersebut, atau `null`. Ia hanya melihat `fixed` — kempen tidak pernah digunakan
+  sebagai pautan "lalai" pembekal.
+
+Peraturan sebenar tentang "rujukan yang manakah menjadi lalai untuk sesuatu pembekal"
+berada dalam `findDefaultReferral()` (`src/lib/radar/referrals.ts`), iaitu fungsi tulen kecil
+dengan **tiada import DB** — selamat untuk diimport ke dalam komponen `"use client"`.
+`getRadarReferrals`/`getDefaultReferralFor` (dalam `index.ts`) memuatkan
+`@/lib/db/radar` dan oleh itu kekal khusus pelayan; papan pemuka pembekal mengimport
+`referrals.ts` secara terus dan bukannya `index.ts` (lihat di bawah) bagi mengelakkan
+`better-sqlite3` dibundel ke dalam pelayar.
+
+### `GET /api/radar/referrals`
+
+Mengikuti susunan get yang sama tepat seperti setiap laluan Radar yang lain:
+`RADAR_ENABLED` dimatikan → `404` (diperiksa dahulu, inersia serupa bait); tidak disahkan →
+`401`; jika tidak, mencetuskan penyegerakan semasa bacaan (lihat di atas) apabila cache
+sudah lapuk, kemudian `200` dengan `{ fixed, campaigns, tier }` — `tier` datang terus
+daripada baris cache (yang mungkin baru sahaja disegarkan) dan bersifat maklumat semata-mata.
+Tidak pernah memproksi pelayan suapan secara terus — sumber laluan itu sendiri tidak
+mengandungi panggilan `fetch(`; rangkaian hanya berlaku di dalam
+`syncRadarReferrals()`, mengikut prinsip cache tempatan sahaja yang sama seperti
+`/api/radar/catalog`.
+
+### UI papan pemuka — tab "Kredit percuma" pada `/dashboard/radar`
+
+Menggunakan semula halaman Radar sedia ada
+(`src/app/(dashboard)/dashboard/radar/page.tsx`) sebagai tab kedua dan bukannya laluan
+baharu — kurang permukaan penghalaan/i18n untuk ciri yang merupakan variasi data yang
+sememangnya diambil oleh halaman tersebut. Selepas opt-in, bar tab menawarkan
+**Katalog** (jadual sedia ada) dan **Kredit percuma**:
+
+- Kad yang `requiredAction`-nya bermula dengan `Referral link · Prefer no referral?` memaparkan
+  **Pautan rujukan** di sebelah **Daftar**, bersama **Halaman rasmi (tanpa rujukan)**
+  di sebelahnya. Pautan rasmi ialah tindakan utama apabila `userBenefit` tiada atau
+  `null`. Syarat program mempunyai pautannya sendiri jika tersedia.
+- Kad yang tindakannya bermula dengan `No referral ·` hanya memaparkan pautan rasmi. Kad
+  legasi memaparkan arahan sedia ada dan pautan **Tuntut kredit**.
+- Kempen memaparkan tarikh tamat jika ada. Pautan dibuka dalam tab baharu dengan
+  `noopener noreferrer`.
+
+### Pengepala penyedia
+
+Nama penyedia memaut ke laman web rasmi. Apabila rujukan tersedia,
+`ReferralDisclosure` memaparkan **Pautan rujukan** di sebelah **Daftar**. Halaman rasmi
+ialah tindakan utama. Syarat program mempunyai pautannya sendiri jika tersedia.
+
+`ProviderDetailPageClient` membaca senarai tetap daripada `GET /api/radar/referrals`.
+Entri Radar menyediakan pautan pengepala apabila jenisnya ialah `fixo`, `isDefault` adalah benar,
+`referralDisclosureOf(requiredAction)` mengembalikan `"referral"`, dan `officialUrl`
+tersedia. URL rasmi serta rujukannya diutamakan berbanding pautan katalog.
+
+Jika tiada entri Radar yang memenuhi syarat, `resolveProviderHeaderLinks()` menggunakan
+`website` katalog dan `referral` pilihan. Ini meliputi Radar yang dinyahdayakan,
+penyegerakan tanpa keizinan, cache kosong dan penyedia tanpa rujukan lalai.
+Pautan penaja legasi menggunakan URL katalog.
+
+`ProviderSchema` mengesahkan medan `referral` pilihan pada pemalar penyedia:
+
+- `url` ialah URL rujukan HTTPS.
+- `userBenefitKey` ialah kunci dalam mesej UI bahasa Inggeris atau `null`.
+- `termsUrl` ialah URL HTTPS yang diperlukan untuk syarat program.
+
+---
+
+## Cara mengehos suapan sendiri
+
+Fork atau pengehos sendiri yang mahukan kawalan penuh terhadap katalog boleh menjalankan perkhidmatan
+suapan mereka sendiri tanpa menyentuh kod klien:
+
+1. Sediakan endpoint `GET /v1/catalog/latest` yang mengembalikan isi JSON yang memenuhi
+   `RadarFeedSchema` (`src/lib/radar/feedSchema.ts`) — peringkat atas `feed:
+"omniroute-radar"`, `schemaVersion: 2`, `version`, `tier`, `providers`, `models`,
+   `quirks`, dan `totals`. Patuhi `x-omniroute-radar-schema: 2`; pelayan yang serasi dengan
+   peralihan hendaklah menetapkan permintaan tanpanya kepada artifak v1 yang ditandatangani secara berasingan.
+2. Tandatangani bait respons yang tepat dengan pasangan kunci Ed25519 dan kembalikan tandatangan
+   base64 dalam pengepala respons `x-omniroute-feed-signature`.
+3. Tetapkan `RADAR_FEED_URL` kepada URL asas baharu dan `RADAR_FEED_PUBKEY` kepada kunci awam
+   yang sepadan (base64-DER SPKI atau PEM) — lihat
+   [rujukan pemboleh ubah persekitaran](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting).
+4. Dengan skrin Radar didayakan, pilih untuk turut serta melalui `POST /api/radar/settings` (`{ optIn: true }`).
+
+Tiada perubahan kod lain diperlukan — `verifyFeedBytes()` mengambil alih secara automatik
+(`getFeedPublicKeys()` dalam `src/lib/radar/pinnedKeys.ts`), dan perbandingan versi,
+pengesahan skema, serta peraturan penggabungan digunakan secara serupa pada suapan yang
+dihoskan sendiri.
+
+Pautan rujukan (lihat [Pautan rujukan (kredit percuma)](#referral-links-free-credits)
+di atas) ialah artifak berasingan dan pilihan: fork yang hanya menyediakan `/v1/catalog/latest`
+masih berfungsi sepenuhnya — `syncRadarReferrals()` merosot kepada `{ status: "error" }` apabila menerima `404`
+daripada `/v1/referrals/latest` dan cache kekal kosong, jadi
+`GET /api/radar/referrals` terus mengembalikan `{ fixed: [], campaigns: [], tier: null }`
+tanpa menyebabkan bahagian halaman yang lain gagal. Untuk turut menawarkan pautan rujukan, sediakan
+`GET /v1/referrals/latest` yang memenuhi `RadarReferralsFeedSchema`
+(`src/lib/radar/referralsFeedSchema.ts`) dan tandatanganinya dengan pasangan kunci Ed25519 yang sama seperti
+suapan katalog.
+
+Promosi menggunakan artifak pilihan `GET /v1/promotions/latest`. Sediakan bentuk yang diterima
+oleh `parseRadarPromotionsFeed()` dalam `src/lib/radar/promotionsSchema.ts`.
+Tetapkan pengepala respons `x-omniroute-feed-tier` kepada `live` dan tandatangani bait yang tepat
+dengan kunci yang sama.
+
+Intel juga bersifat pilihan dengan cara yang sama. Pengehos sendiri boleh menyediakan `GET /v1/intel/latest` menggunakan
+`RadarIntelFeedSchema` (`src/lib/radar/intelFeedSchema.ts`) dan menandatangani bait yang tepat dengan
+kunci Ed25519 dikongsi. Respons `404` daripada endpoint ini mengosongkan cache Intel setempat.
+
+---
+
+## Dokumentasi berkaitan
+
+- [`docs/security/ERROR_SANITIZATION.md`](../security/ERROR_SANITIZATION.md) — corak respons ralat yang diikuti oleh laluan `/api/radar/*`.
+- [`docs/reference/ENVIRONMENT.md`](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting) — rujukan `RADAR_FEED_URL` / `RADAR_FEED_PUBKEY`.
