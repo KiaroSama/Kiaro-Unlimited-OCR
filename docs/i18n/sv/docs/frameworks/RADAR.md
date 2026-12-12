@@ -1,0 +1,771 @@
+# Radar Free-Model Catalog (Svenska)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../frameworks/RADAR.md) · 🇪🇹 [am](../../../am/docs/frameworks/RADAR.md) · 🇸🇦 [ar](../../../ar/docs/frameworks/RADAR.md) · 🇦🇿 [az](../../../az/docs/frameworks/RADAR.md) · 🇧🇬 [bg](../../../bg/docs/frameworks/RADAR.md) · 🇧🇩 [bn](../../../bn/docs/frameworks/RADAR.md) · 🇧🇦 [bs](../../../bs/docs/frameworks/RADAR.md) · 🇨🇿 [cs](../../../cs/docs/frameworks/RADAR.md) · 🇩🇰 [da](../../../da/docs/frameworks/RADAR.md) · 🇩🇪 [de](../../../de/docs/frameworks/RADAR.md) · 🇬🇷 [el](../../../el/docs/frameworks/RADAR.md) · 🇪🇸 [es](../../../es/docs/frameworks/RADAR.md) · 🇪🇪 [et](../../../et/docs/frameworks/RADAR.md) · 🇮🇷 [fa](../../../fa/docs/frameworks/RADAR.md) · 🇫🇮 [fi](../../../fi/docs/frameworks/RADAR.md) · 🇫🇷 [fr](../../../fr/docs/frameworks/RADAR.md) · 🇮🇪 [ga](../../../ga/docs/frameworks/RADAR.md) · 🇮🇳 [gu](../../../gu/docs/frameworks/RADAR.md) · 🇳🇬 [ha](../../../ha/docs/frameworks/RADAR.md) · 🇮🇱 [he](../../../he/docs/frameworks/RADAR.md) · 🇮🇳 [hi](../../../hi/docs/frameworks/RADAR.md) · 🇭🇷 [hr](../../../hr/docs/frameworks/RADAR.md) · 🇭🇺 [hu](../../../hu/docs/frameworks/RADAR.md) · 🇦🇲 [hy](../../../hy/docs/frameworks/RADAR.md) · 🇮🇩 [id](../../../id/docs/frameworks/RADAR.md) · 🇳🇬 [ig](../../../ig/docs/frameworks/RADAR.md) · 🇮🇹 [it](../../../it/docs/frameworks/RADAR.md) · 🇯🇵 [ja](../../../ja/docs/frameworks/RADAR.md) · 🇬🇪 [ka](../../../ka/docs/frameworks/RADAR.md) · 🇰🇭 [km](../../../km/docs/frameworks/RADAR.md) · 🇮🇳 [kn](../../../kn/docs/frameworks/RADAR.md) · 🇰🇷 [ko](../../../ko/docs/frameworks/RADAR.md) · 🇱🇹 [lt](../../../lt/docs/frameworks/RADAR.md) · 🇱🇻 [lv](../../../lv/docs/frameworks/RADAR.md) · 🇮🇳 [ml](../../../ml/docs/frameworks/RADAR.md) · 🇮🇳 [mr](../../../mr/docs/frameworks/RADAR.md) · 🇲🇾 [ms](../../../ms/docs/frameworks/RADAR.md) · 🇲🇹 [mt](../../../mt/docs/frameworks/RADAR.md) · 🇲🇲 [my](../../../my/docs/frameworks/RADAR.md) · 🇳🇵 [ne](../../../ne/docs/frameworks/RADAR.md) · 🇳🇱 [nl](../../../nl/docs/frameworks/RADAR.md) · 🇳🇴 [no](../../../no/docs/frameworks/RADAR.md) · 🇮🇳 [or](../../../or/docs/frameworks/RADAR.md) · 🇮🇳 [pa](../../../pa/docs/frameworks/RADAR.md) · 🇵🇭 [phi](../../../phi/docs/frameworks/RADAR.md) · 🇵🇱 [pl](../../../pl/docs/frameworks/RADAR.md) · 🇵🇹 [pt](../../../pt/docs/frameworks/RADAR.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/frameworks/RADAR.md) · 🇷🇴 [ro](../../../ro/docs/frameworks/RADAR.md) · 🇷🇺 [ru](../../../ru/docs/frameworks/RADAR.md) · 🇱🇰 [si](../../../si/docs/frameworks/RADAR.md) · 🇸🇰 [sk](../../../sk/docs/frameworks/RADAR.md) · 🇸🇮 [sl](../../../sl/docs/frameworks/RADAR.md) · 🇷🇸 [sr](../../../sr/docs/frameworks/RADAR.md) · 🇰🇪 [sw](../../../sw/docs/frameworks/RADAR.md) · 🇮🇳 [ta](../../../ta/docs/frameworks/RADAR.md) · 🇮🇳 [te](../../../te/docs/frameworks/RADAR.md) · 🇹🇭 [th](../../../th/docs/frameworks/RADAR.md) · 🇹🇷 [tr](../../../tr/docs/frameworks/RADAR.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/frameworks/RADAR.md) · 🇵🇰 [ur](../../../ur/docs/frameworks/RADAR.md) · 🇺🇿 [uz](../../../uz/docs/frameworks/RADAR.md) · 🇻🇳 [vi](../../../vi/docs/frameworks/RADAR.md) · 🇳🇬 [yo](../../../yo/docs/frameworks/RADAR.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/frameworks/RADAR.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/frameworks/RADAR.md)
+
+---
+
+> **Sanningskälla:** `src/lib/radar/`, `src/lib/db/radar.ts`, `src/app/api/radar/`
+> **Bevisgräns för den hostade tjänsten:** reglerna på serversidan som beskrivs här verifierades
+> 2026-09-01 mot den avsiktligt privata Radar-servern vid den exakta revisionen
+> `main@dce70f004364912f3f144cdb69f4cbcde16093ed`. Den implementationen distribueras inte i
+> detta OSS-repositorium; tillgänglighet hos den hostade tjänsten är fortfarande ett separat driftstillstånd.
+
+Radar är ett **valfritt tillägg** som lägger en signerad, nyligen kuraterad katalog över gratis modeller ovanpå releasebaslinjen (`FREE_MODEL_BUDGETS` i
+`open-sse/config/freeModelCatalog.data.ts`). Det finns eftersom landskapet för gratistjänster förändras
+snabbare än releasecykeln — leverantörer lägger till, minskar eller avvecklar gratiskvoter mellan
+releaser, och baslinjekatalogen kan endast uppdateras när en ny version släpps.
+
+Releasekatalogen är tillgänglig utan en GitHub-stjärna. Radar uppdaterar gränser och
+status vid läsning och kan lägga till nyligen upptäckta modeller mellan releaser. Operatörer
+kan dölja och återställa modeller lokalt. Se [Regler för sammanfogning av överlagring vid läsning](#read-time-overlay-merge-rules).
+
+---
+
+## Leveransstatus
+
+| Område            | Klientbeteende                                                                                                                                                       |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Signerad katalog  | `RADAR_ENABLED` exponerar Radar. Opt-in startar serverbaserade nedladdningar med Ed25519-verifiering, lokal cachning och modellöverskrivningar vid läsning.          |
+| Hänvisningslänkar | Ett separat signerat flöde tillhandahåller fasta länkar och kampanjer enligt sitt eget uppdateringsschema.                                                           |
+| Kampanjer         | Ett signerat flöde tillhandahåller kampanjsidan. Korten visar belopp, villkor, datum och verifieringsstatus.                                                         |
+| Intel             | Ett separat signerat flöde tillhandahåller rankningar, katalogens aktualitet och katalogens förändringar. Radar-sidan länkar till Intel när en cache är tillgänglig. |
+| CLI               | Kommandona `omniroute radar status` och `omniroute radar sync` använder det lokala API:et.                                                                           |
+
+---
+
+## Läsare för offentliga meddelanden
+
+Den generiska meddelandeläsaren är separat från Radar-featureflaggan. Dashboardens startsida och
+ändringsloggsvisaren hämtar repots offentliga `news.json` genom en vanlig `GET` till
+`NEWS_JSON_URL` (`src/shared/utils/releaseNotes.ts`). De skickar ingen Radar-inställning, prompt,
+leverantörskonfiguration, användningspost eller lokal avvisningsstatus.
+
+`news.json` använder det slutna v2-schemat som implementeras av `parseNewsPayload()`:
+
+- `schemaVersion: 2` och en begränsad `items[]`-samling;
+- stabila, unika meddelandevärden för `id`;
+- explicita fälten `active` och `publishedAt` i ISO-format;
+- obligatorisk engelsk text med valfri lokaliserad text;
+- valfria HTTPS-länkar utan autentiseringsuppgifter och en ikon från tillåtelselistan;
+- urval med de nyaste aktiva först, språkreserv till engelska och lokal avvisning per ID.
+
+Parsern accepterar tillfälligt den tidigare singularformen `{ active, title, message, ... }` så att
+äldre forks kan migrera utan en trasig ändringsloggsvy. Ogiltiga flöden är inaktiva. Radar-
+lanseringsposten levereras med `active: false`; att ändra detta till `true` är en separat åtgärd
+efter merge och driftsättning och ändrar inte `RADAR_ENABLED` eller det fristående opt-in-valet för
+flödessynkronisering.
+
+### Allvarlighetsgrad och förfallodatum (v3, valfritt)
+
+När featureflaggan `ANNOUNCEMENT_SEVERITY_ENABLED` är aktiverad (avstängd som standard) förstår
+läsaren även en v3-representation av samma kanal, publicerad på
+`public/announcements/v3.json` (`NEWS_V3_JSON_URL` i `src/shared/utils/releaseNotes.ts`). När
+flaggan är avstängd läser dashboarden endast `news.json`, precis som ovan, och begär aldrig v3-
+filen.
+
+`parseSeverityNewsPayload()` validerar det slutna v3-schemat:
+
+- `schemaVersion: 3`, samma fält för poster som i v2, plus en obligatorisk `severity` på
+  `info`, `warning` eller `critical` och ett valfritt `expiresAt` (datum och tid i ISO-format, efter
+  `publishedAt`);
+- en `critical`-post måste ha `expiresAt`; det finns ingen blockerande modal, utan en kritisk post är
+  en markerad banner som kan avvisas;
+- samma begränsningar som i v2: unika ID:n, HTTPS-länkar utan autentiseringsuppgifter, en ikon från
+  tillåtelselistan och obligatorisk engelsk text.
+
+Läsregler (`fetchNewsPayload()`, `listVisibleNews()`, `selectVisibleNews()`):
+
+- v3-begäran är en `GET` utan autentiseringsuppgifter, med en bytegräns (64 KiB) och en tidsgräns
+  (5 s);
+- ett giltigt v3-flöde är auktoritativt, även om det är tomt, så en återkallelse som publiceras i v3
+  gör inte att en v2-post kommer tillbaka; en otillgänglig, för stor eller ogiltig v3-fil faller
+  tillbaka till `news.json`;
+- v2 och den tidigare singularformen behåller sitt beteende och läses som `info`;
+- en post är synlig när `publishedAt <= now < expiresAt`; dashboarden omvärderar vid nästa
+  publicerings- eller förfallotidpunkt (`nextNewsTransitionMs()`), så ett tidsbegränsat meddelande
+  försvinner från en öppen sida utan omladdning eller en ny begäran;
+- startsidan visar ett meddelande, rangordnat efter allvarlighetsgrad och sedan datum, och hoppar
+  över avvisade ID:n (avvisningen gäller fortfarande per ID); ändringsloggens nyhetsflik behåller
+  kronologisk ordning och anger allvarlighetsgraden för varje post.
+
+V3-filen måste behålla samma ID:n och aktiveringsstatus som `news.json` (Radar-posterna förblir
+`active: false`); detta fastställs av `tests/unit/news-feed-contract.test.ts`.
+
+---
+
+<a id="flag-radar_enabled-default-off"></a>
+
+## Flagga: `RADAR_ENABLED` (skärmar aktiverade som standard; synkronisering kräver aktivt val)
+
+Funktionsflaggan `RADAR_ENABLED` visar Radar-skärmarna som standard
+(`src/shared/constants/featureFlags/RADAR_ENABLED.ts`, kategorin `policies`,
+`defaultValue: "true"`). Nedladdningar av feeden kräver separat samtycke.
+
+**När flaggan uttryckligen är avstängd:**
+
+- Radar API-läsningar och -skrivningar returnerar `404` före autentisering, inklusive
+  de lokala modellstatus-endpointarna.
+- Radar-katalogen, kombinationerna, erbjudandena och Intel-sidorna renderar
+  `notFound()`. Guidad konfiguration visar ett meddelande om att flaggan är
+  inaktiverad när den försöker läsa in en leverantör.
+- `getRadarCatalog()` (`src/lib/radar/index.ts`) returnerar den orörda baslinjen —
+  samma antal poster, samma värden, där varje post är märkt med `origin: "baseline"` —
+  och läser aldrig feed-cachen.
+- Varje synkroniseringsmodul returnerar `{ status: "disabled" }` innan den kontaktar feed-tjänsten.
+
+---
+
+## Datasynkronisering är ett SEPARAT aktivt val — integritetslöftet
+
+Det aktiva valet för synkronisering lagras i `radar_settings.opt_in` (`src/lib/db/radar.ts`,
+migreringen `136_radar_cache_settings.sql`). `syncRadar()` kontrollerar flaggan och medgivandet innan feed-tjänsten kontaktas:
+
+```
+Flag off      → { status: "disabled" }   — no network call
+Opt-in false  → { status: "opt_out" }    — no network call
+```
+
+Före det aktiva valet förblir schemaläggaren inaktiv, katalogen levererar releasebaslinjen och feedläsarna håller tillbaka cachade data och metadata.
+
+När flaggan och det aktiva valet är aktiverade laddar synkronisering på serversidan ner de publicerade Radar-feeden via HTTPS. Katalogförfrågan använder `x-omniroute-radar-schema: 2`. De som driftar själva kan publicera en separat signerad v1-artefakt för klienter som utelämnar schemahuvudet.
+
+Feed-tjänsten ser käll-IP-adressen. Om du auktoriserar [stjärnupplåsning](#star-unlock) skickar OmniRoute GitHub-token till Radar endast för att verifiera stjärnan. Det skickar det lagrade passet, som innehåller ditt GitHub-användar-ID och din inloggning, med varje synkronisering av katalogen, kampanjer, erbjudanden eller Intel. Hälso- och hänvisningsförfrågningar innehåller inget pass.
+
+Radar-synkronisering skickar aldrig prompter, svar, konversationer, leverantörsautentiseringsuppgifter, modelltrafik, drifttid, latens eller lokal leverantörskonfiguration. OmniRoute verifierar varje feed-svar innan dess nyttolast cachas. Se [säkerhetsmodellen](#security-model).
+
+Schemaläggaren kontrollerar katalogen, äldre erbjudanden och Intel ungefär en gång om dagen. För dessa feedar kan en matchande version förnya `fetchedAt` utan att ersätta den cachade nyttolasten. Hänvisningar och kampanjer har sex timmars färskhetsfönster. Hänvisningar kan även uppdateras vid läsning. Om synkronisering stängs av rensas de signerade feed-cacharna, stjärnpasset och GitHub-token. Lokala modellöverskridningar bevaras.
+
+---
+
+## Åtkomst- och säkerhetsregler som visas före valet att delta
+
+Den inaktiva instrumentpanelen visar reglerna för synkroniseringsåtkomst och sekretess före
+knappen för att välja att delta. Se [Star unlock](#star-unlock) för feedserverns åtkomstregler.
+Kampanjer med ett slutdatum löper ut vid den tidpunkt som anges i feeden.
+
+---
+
+## End-to-end-aktivering och guidad konfiguration
+
+1. Öppna `/dashboard/radar` och välj **Håll katalogen uppdaterad**, eller godkänn
+   liveuppdateringar på `/dashboard/free-tiers`. Båda åtgärderna sparar samtycke med
+   `POST /api/radar/settings` och `{ optIn: true }`.
+2. Låt sidan synkronisera katalogen eller välj **Synkronisera nu**, och bekräfta den visade
+   versionen och hämtningstiden. En autentiserad `GET /api/radar/status` visar opt-in-status
+   och cachetillståndet för varje feed. `POST /api/radar/sync-all` kan uppdatera alla feeds.
+3. Öppna `/dashboard/radar/setup?provider=<provider>` och följ leverantörens
+   konfigurationsguide. Spara din anslutning via instrumentpanelen Providers, återgå till
+   Radar och välj **Testa anslutning**.
+4. Öppna `/dashboard/radar/combos` när kompatibla leverantörsanslutningar är aktiva.
+   Granska den föreslagna familjen och skapa en kombination.
+5. Läs in Radar och konfigurationssidan igen för att bekräfta att opt-in-statusen, den
+   cachade katalogen och leverantörsanslutningen finns kvar.
+
+## Privat länk till adminpanelen
+
+`RADAR_ADMIN_URL` lägger valfritt till **Radar Admin ↗** omedelbart efter det användarsynliga
+Radar-objektet i sidofältssektionen Costs. Den har avsiktligt inget standardvärde: när variabeln är
+osatt eller ogiltig innehåller det statiska sidofältet, kommandopaletten och skärmen för anpassning av
+sidofältet inget adminobjekt och ingen privat URL.
+
+Värdet löses på serversidan och vidarebefordras endast via svaret från den management-autentiserade
+`GET /api/settings` till en autentiserad dashboard-session eller till den betrodda
+loopback-ägaren under en lokal bootstrap utan inloggning. CLI-, intern tjänst- och manage-scope API-nyckelautentisering
+får inte värdet. Webbläsaren validerar svaret igen innan den externa länken skapas, som öppnas med
+`noopener noreferrer`.
+
+Använd en HTTPS-URL till en tunnel eller tailnet utan autentiseringsuppgifter. Vanlig HTTP accepteras endast för
+en loopback-SSH-vidarebefordran som `http://127.0.0.1:9351`; andra scheman, inbäddade autentiseringsuppgifter, felaktigt
+formaterade URL:er och fjärrdestinationer över HTTP nekas säkert och lämnar navigeringen inaktiv.
+
+---
+
+## Säkerhetsmodell
+
+### Ed25519-signatur över exakta byte
+
+Feed-nyttolasten signeras med Ed25519. `verifyFeedBytes()`
+(`src/lib/radar/verify.ts`) verifierar signaturen över de **exakta svarsbyten**
+som tas emot över nätverket — nyttolasten serialiseras aldrig om före verifieringen, så
+en byte-för-byte-omkodning kan inte i det tysta ogiltigförklara eller kringgå signaturkontrollen.
+Verifieringsfel (`invalid_signature`) avbryter synkroniseringen innan nyttolasten någonsin
+tolkas eller cachas.
+
+### Fastlåst publik nyckel + rotation
+
+De publika verifieringsnycklarna är fastlåsta i `src/lib/radar/pinnedKeys.ts`
+(`PINNED_FEED_PUBLIC_KEYS`). Nyckeln som signerar i dag står först, och en offline-reservnyckel
+är redan fastlåst efter den, så en rotation behöver inte vänta på en klientversion. En feed
+verifieras när någon fastlåst nyckel godkänner dess signatur. Vid rotation flyttas den nya
+signeringsnyckeln längst fram och den gamla behålls tills alla cachade feeds har signerats om.
+`RADAR_FEED_PUBKEY` ersätter hela arrayen, så en fork ärver inte reservnyckeln.
+
+### Miljövariabler för forks
+
+Två miljövariabler låter forks och självhostare rikta klienten mot sin egen feed i stället för
+den förvalda OmniRoute-tjänsten — se
+[How to self-host a feed](#how-to-self-host-a-feed) nedan:
+
+| Variabel            | Syfte                                                                                                                          |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| `RADAR_FEED_URL`    | Åsidosätter feedens bas-URL (standardvärde `https://radar.omniroute.online`).                                                  |
+| `RADAR_FEED_PUBKEY` | Åsidosätter den fastlåsta publika nyckeln (base64-DER SPKI eller PEM) och ersätter den inbyggda arrayen med denna enda nyckel. |
+
+### Versionsgräns
+
+`syncRadar()` avvisar en nedladdad feed vars `version` inte är strikt nyare än den
+för närvarande cachade versionen (`compareVersions()`, punktseparerad jämförelse av
+`YYYY.MM.DD.n`) — `{ status: "stale" }`. Detta förhindrar att en komprometterad eller
+felkonfigurerad feed-slutpunkt rullar tillbaka en klient till en äldre, annorlunda signerad
+nyttolast.
+
+### Två datum och varför båda sparas
+
+En cachad feed innehåller två distinkta datum, och hela poängen med att spara båda är att
+de inte ska förväxlas:
+
+| Fält          | Hämtas från                    | Besvarar                                            |
+| ------------- | ------------------------------ | --------------------------------------------------- |
+| `generatedAt` | den signerade feed-kroppen     | hur gammal **datan** är                             |
+| `fetchedAt`   | den här installationens klocka | när den här installationen senast bekräftade cachen |
+
+En feed som hämtades för några minuter sedan kan innehålla flera veckor gamla siffror, så
+`fetchedAt` ensamt kan inte tala om för en operatör om överlagringen är färskare än den
+baslinje den bygger på. Båda sparas i `radar_feed_cache`, returneras av
+`getRadarCatalog().meta` och rapporteras separat av `GET /api/radar/status`. En rad som
+cachades innan kolumnen `generated_at` fanns (migrering 163) läses tillbaka som `null` —
+okänt förblir okänt i stället för att låna hämtningstiden. `radar_referrals_cache` har haft
+ett eget `generated_at` sedan migrering 142.
+
+Versionsgränsen ovan jämför `version`, inte något av datumen.
+
+Instrumentpanelen visar `Last fetched`. Offer- och Intel-cacherna sparar endast
+`fetchedAt`, så deras poster i `GET /api/radar/status` utelämnar `generatedAt`.
+
+### Schemavalidering
+
+De nedladdade byten tolkas och valideras mot `RadarFeedSchema`
+(`src/lib/radar/feedSchema.ts`, ett Zod-schema) **efter** signaturverifieringen. En
+schemamissmatch returnerar `{ status: "invalid_schema" }` och cachen lämnas
+oförändrad. Den cachade nyttolasten valideras dessutom på nytt defensivt vid varje läsning
+(`getRadarCatalog()`) — en korrupt eller manuellt redigerad cachad rad faller tillbaka till
+baslinjen i stället för att levereras.
+
+### Storleksgräns för svar (10 MB)
+
+`syncRadar()` tillämpar en **hård gräns på 10 MB** för feedens svarskropp — den signerade
+feeden är ett JSON-dokument i KB-storlek, så allt över denna gräns tyder på en felkonfigurerad
+eller fientlig `RADAR_FEED_URL` (eller en upstream-tjänst som levererar skräp), inte en
+legitim katalog. Tillämpningen sker i två lager:
+
+1. En förhandskontroll av `Content-Length` hoppar över läsningen av hela kroppen när
+   huvudet redan anger ett värde över gränsen.
+2. En löpande totalsumma under läsningen av kroppen tillämpar gränsen även när
+   `Content-Length` saknas eller underskattar den faktiska storleken — huvudet litas aldrig
+   på ensamt. Genom att sammanfoga de ackumulerade delarna bevaras de exakta
+   byten som behövs för Ed25519-signaturkontrollen därefter.
+
+Om gränsen överskrids returneras `{ status: "too_large" }` och cachen lämnas orörd,
+enligt samma icke-förstörande mönster som alla andra synkroniseringsfel
+(`invalid_signature`, `invalid_schema`, `stale`).
+
+---
+
+## Nivåer: `community` och `live`
+
+Katalogschemat accepterar `community` och `live`. Äldre flöden kan fortfarande leverera en
+`community`-ögonblicksbild. När stjärnkontroll är aktiverad kräver en begäran till liveflödet
+ett giltigt pass. Om tjänsten avvisar begäran eftersom ett giltigt pass saknas kan synkroniseringen returnera
+`star_required` och behålla den befintliga cachen.
+
+### Så läser OmniRoute den levererade nivån
+
+`syncRadar()` accepterar `community` eller `live` från svarsheadern `x-omniroute-feed-tier`.
+Om headern saknas eller är ogiltig används fältet `tier` i den signerade brödtexten. OmniRoute cachar det
+fastställda värdet och visar det i kontrollpanelen.
+
+## Stjärnupplåsning
+
+Feedens `GET /health` rapporterar `starGate` med `mode` (`off` eller `enforce`) och
+`enforceAfter` (en tidsstämpel eller `null`). Grinden är för närvarande `off`. Åtkomsten
+ändras endast när feedservern ställer in `mode` på `enforce` och eventuell tidsstämpel för
+`enforceAfter` har nåtts. När `enforceAfter` är inställt på `null` börjar tillämpningen
+omedelbart.
+
+När tillämpningen börjar kräver liveuppdateringar av katalogen, kampanjer, erbjudanden och Intel
+en stjärna på [OmniRoute GitHub-repositoryt](https://github.com/cheaper-inference/OmniRoute).
+De offentliga sidorna, katalogens totaler och metodik, hänvisningar och feedens hälsostatus
+är öppna utan en stjärna. Utgåvekatalogen förblir också tillgänglig. Routning,
+`/v1/models` och `auto` använder utgåvekatalogen.
+
+### Auktorisera och verifiera
+
+1. Välj **Lås upp med GitHub** på Radar- eller Free Tiers-instrumentpanelen när
+   upplåsningskortet visas. Kör `omniroute radar star` i en terminal.
+2. Ange den visade koden på [github.com/login/device](https://github.com/login/device)
+   och auktorisera enheten. GitHubs enhetsflöde begär inga OAuth-omfattningar.
+3. OmniRoute skickar token till Radars feedserver. Radar kontrollerar din stjärna och
+   returnerar ett signerat passerkort. Instrumentpanelen försöker synkronisera igen när
+   kontrollen lyckas och synkronisering är aktiverad. Om Radar inte hittar stjärnan,
+   stjärnmarkera repositoryt och välj **Kontrollera igen** eller använd `--recheck` för
+   att återanvända den lagrade token.
+
+OmniRoute anropar `POST https://github.com/login/device/code` för att begära koden och
+`POST https://github.com/login/oauth/access_token` för att hämta token. Radar hanterar
+kontrollen av repositoryts stjärna på sin feedserver. Under synkronisering försöker OmniRoute
+förnya ett passerkort nära utgångstiden eller efter att feeden rapporterar att det har gått ut.
+
+### Lagring och borttagning
+
+OmniRoute lagrar passerkortet, GitHub-token, inloggningen och passerkortets utgångstid i den
+lokala SQLite-tabellen `radar_settings`. Passerkortet och token krypteras vid lagring när
+`STORAGE_ENCRYPTION_KEY` är konfigurerad. Utan den nyckeln lagras de som klartext. Feedservern
+sparar inte token eller passerkortet.
+
+Om du vill ta bort auktoriseringen kör du `omniroute radar star --forget` eller skickar en
+autentiserad `DELETE /api/radar/star` till instrumentpanelen. Båda rensar det lagrade
+passerkortet och token samt inloggningen och passerkortets utgångstid. Om du stänger av
+Radars synkronisering rensas de också.
+
+### CLI-alternativ
+
+| Alternativ  | Beteende                                                      |
+| ----------- | ------------------------------------------------------------- |
+| `--status`  | Visa aktuell upplåsningsstatus.                               |
+| `--forget`  | Rensa den lokala auktoriseringen.                             |
+| `--recheck` | Verifiera stjärnan igen med den lagrade token.                |
+| `--json`    | Skriv resultatet som JSON. Skicka enhetsprompten till stderr. |
+
+Använd ett av `--status`, `--forget` eller `--recheck` per anrop. `--json` kan
+kombineras med vilket som helst av dem.
+
+### Lokala instrumentpanelsrutter
+
+Dessa rutter kräver autentisering och en aktiverad `RADAR_ENABLED`-flagga.
+
+| Metod    | Rutt                      | Beteende                                                |
+| -------- | ------------------------- | ------------------------------------------------------- |
+| `POST`   | `/api/radar/star/start`   | Starta enhetsauktorisering och returnera användarkoden. |
+| `POST`   | `/api/radar/star/poll`    | Hämta auktorisering och verifiera stjärnan.             |
+| `POST`   | `/api/radar/star/recheck` | Verifiera stjärnan med den sparade token.               |
+| `DELETE` | `/api/radar/star`         | Rensa den sparade auktoriseringen.                      |
+
+---
+
+## Regler för overlay-sammanslagning vid läsning
+
+`applyFeed()` (`src/lib/radar/applyFeed.ts`) sammanfogar det cachade feedet **över**
+den statiska baslinjen **vid läsning**, inuti `getRadarCatalog()`. Baslinjearrayen
+(`FREE_MODEL_BUDGETS`) ändras aldrig — en `MergedEntry[]` beräknas på nytt vid varje anrop.
+
+Fyra regler, i prioritetsordning:
+
+1. **Feedet skriver aldrig över en lokal åsidosättning.** Per fält: om operatören har
+   anpassat ett fält för en post (`localOverrides`-map, med nyckeln `provider:modelId`),
+   hoppas feedets värde för just det fältet över — operatörens värde gäller.
+2. **`enabled: false` inaktiverar posten, med proveniens.** En feed-post som stänger av
+   en post sätter `enabled: false` och `disabledBy: "radar"` i det sammanslagna resultatet,
+   så att UI:t kan förklara _varför_ en post gick från tillgänglig till inaktiverad.
+3. **En användartillagd post som inte finns i feedet finns kvar oförändrad.** Poster som
+   bara finns i baslinjen (eller lades till lokalt) och inte har någon motsvarande feed-post
+   skickas vidare oförändrade.
+4. **En tombstonad post återupplivas aldrig.** Om operatören uttryckligen har tagit bort en
+   post (`tombstones`-mängden) återställer inte feedet posten om samma
+   `provider:modelId` läggs till igen i en senare version.
+
+De redigerbara fälten och tombstones sparas i
+`radar_local_model_state` (migreringen `153_radar_local_model_state.sql`). Den publika DB-adaptern
+(`src/lib/db/radar.ts`) omvandlar dessa rader till den `localOverrides`-map och den
+`tombstones`-mängd som används av `applyFeed()`; i produktion läser `getRadarCatalog()` in detta
+tillstånd efter att flagg-, cache- och schemagates har passerats. Endast `displayName` och `enabled`
+kan redigeras av operatören. Provider-/modellidentitet, feedproveniens, kvot, funktioner, ToS
+och konfigurationsdata kan inte skrivas via detta gränssnitt.
+
+Dashboarden exponerar fyra lokala åtgärder:
+
+- **Redigera** ändrar det lokala visningsnamnet och det aktiverade tillståndet.
+- **Återställ lokala ändringar** rensar båda redigerbara fälten utan att ändra en tombstone.
+- **Dölj** skapar en tombstone, så att senare feeduppdateringar inte kan återskapa raden.
+- **Återställ** tar bort tombstonen; en separat sparad åsidosättning fortsätter att gälla.
+
+Ett feed med `enabled: false` är fortfarande säkerhetsundantaget: det vinner över ett
+inaktuellt lokalt `enabled: true`, håller den sammanslagna posten inaktiverad och
+registrerar `disabledBy: "radar"`.
+
+Katalogpublikationer använder `schemaVersion: 2`. `contextWindow` och var och en av `tools`, `vision` och
+`thinking` är oberoende av varandra `number | null` / `boolean | null`: `null` betyder okänt, medan
+`false` betyder att en officiell providerkälla som uttryckligen bekräftats av D16 anger att funktionen saknas.
+Interna OmniRoute-register-/modellspecifikationsflaggor befordras aldrig direkt till fakta i feedet. Klienten
+accepterar fortfarande v1-ögonblicksbilder; eftersom den gamla byggaren använde `false` som platshållare för
+frånvaro normaliseras v1 `false` till okänt, medan v1 `true` fortsätter att vara ett faktum. Okända
+schemaversioner stängs säkert, och den senaste giltiga cachen förblir tillgänglig. Varje v2-modell med ett
+icke-null-värde för kontext/funktion måste innehålla en autentiseringsuppgiftsfri HTTPS
+`metadataEvidenceUrls[]`; annars misslyckas schemavalideringen och cachen ersätts inte. Katalogtabellen
+visar alla tre tillstånden som `✓`, `✕` och `?`.
+
+### Guidade kombinationer och MCP-åtkomst
+
+Bekräftade `familyId`-värden överlever overlay-sammanslagningen vid läsning och styr den rena
+modulen `buildRadarComboSuggestions()` (`src/lib/radar/comboSuggestions.ts`). En familj föreslås
+endast när minst två distinkta providers har aktiva anslutningar och exponerar det exakt kurerade
+modell-ID:t. Inaktiverade modeller, inaktiva providers, saknade modell-ID:n, ensamstående familjer
+och tvetydiga alias-/prefixmatchningar stängs säkert. Förslag använder den befintliga strategin
+`priority` och sorterar det största återkommande månadsbeloppet först; UI:t skapar dem endast via
+`POST /api/combos`.
+
+Det guidade UI:t finns på `/dashboard/radar/combos`. Det läser endast de lokala
+`GET /api/radar/catalog`- och `GET /api/combos/builder/options`-endpoints. Det initierar aldrig
+Radar-synkronisering, läser aldrig provideruppgifter och skriver aldrig direkt till kombinationsdatabasen.
+
+MCP-klienter kan läsa samma lokala projektion med `omniroute_radar_catalog` (`read:radar`). De
+valfria filtren `provider`, `familyId` och `enabledOnly` utvärderas efter en lokal
+`GET /api/radar/catalog`-läsning. Dess slutna output innehåller katalogmetadata samt provider/modell,
+visningsnamn, `familyId`, kvot, funktioner, aktiverat tillstånd, ursprung och `disabledBy`; konfigurations-URL:er,
+steg, anslutningar, e-postadresser, nycklar och hänvisningsdata returneras aldrig. Detta verktyg är
+skrivskyddat och anropar aldrig `/api/radar/sync`.
+När det cachade feedet är äldre än den installerade katalogen är `meta.olderThanRelease` `true` och
+verktyget returnerar modeller från den installerade katalogen med lokala åsidosättningar och tombstones tillämpade.
+
+### Proveniensmarkörer
+
+Varje sammanslagen post innehåller ett `origin`-fält som UI:t visar som en etikett:
+
+- `"baseline"` — oförändrad från den statiska releasekatalogen.
+- `"radar"` — ett eller flera fält har uppdaterats av feedet.
+- `"local"` — operatören har minst en lokal åsidosättning för denna post (lokala
+  åsidosättningar vinner alltid över feedet enligt regel 1, oavsett vad feedet anger).
+
+---
+
+## Lokala gränssnitt — aldrig en proxy för flöden
+
+De lokala Radar-ruttfamiljerna nedan stöder användargränssnittet under `src/app/api/radar/`:
+
+| Rutt                                  | Metod  | Syfte                                                                                                                                 |
+| ------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `/api/radar/catalog`                  | GET    | Returnerar den sammanslagna katalogen (`getRadarCatalog()`) från den lokala cachen.                                                   |
+| `/api/radar/sync`                     | POST   | Utlöser `syncRadar()` på serversidan och returnerar resulterande status.                                                              |
+| `/api/radar/settings`                 | GET    | Returnerar `{ optIn }`.                                                                                                               |
+| `/api/radar/settings`                 | POST   | Anger deltagande från `{ optIn: boolean }`.                                                                                           |
+| `/api/radar/referrals`                | GET    | Returnerar `{ fixed, campaigns, tier }` från den lokala cachen — se [Värvningslänkar](#referral-links-free-credits) nedan.            |
+| `/api/radar/promotions`               | GET    | Returnerar `{ promotions, meta }` från den lokala kampanjcachen.                                                                      |
+| `/api/radar/promotions/sync`          | POST   | Kör `syncRadarPromotions()` på serversidan när deltagande har aktiverats.                                                             |
+| `/api/radar/promotions/{id}/feedback` | POST   | Skickar en anonym röst för `works` eller `ended` när deltagande i Radar-synkronisering har aktiverats.                                |
+| `/api/radar/offers`                   | GET    | Returnerar aktiva poster från den äldre erbjudandecachen.                                                                             |
+| `/api/radar/offers/sync`              | POST   | Kör `syncRadarOffers()` på serversidan när deltagande har aktiverats.                                                                 |
+| `/api/radar/intel`                    | GET    | Returnerar verifierad lokal Intel och dess cachemetadata.                                                                             |
+| `/api/radar/intel/sync`               | POST   | Utlöser `syncRadarIntel()` på serversidan när deltagande har aktiverats.                                                              |
+| `/api/radar/status`                   | GET    | Returnerar skrivskyddad status för lokala inställningar och cachar för katalog, värvningar, erbjudanden och Intel, utan hemligheter.  |
+| `/api/radar/sync-all`                 | POST   | Kör synkronisering på serversidan för katalog, värvningar, äldre erbjudanden, kampanjer och Intel. Returnerar status för varje flöde. |
+| `/api/radar/local-model-state`        | GET    | Listar beständiga åsidosättningar och borttagningsmarkörer för kontroller för redigering och återställning.                           |
+| `/api/radar/local-model-state`        | PATCH  | Anger eller rensar de validerade åsidosättningsfälten `displayName`/`enabled`.                                                        |
+| `/api/radar/local-model-state`        | PUT    | Skapar eller tar bort en borttagningsmarkör med `{ provider, modelId, tombstoned }`.                                                  |
+| `/api/radar/local-model-state`        | DELETE | Rensar redigerbara åsidosättningsfält samtidigt som en eventuell borttagningsmarkör bevaras.                                          |
+
+Webbläsaren kommunicerar med den lokala OmniRoute-servern. Hämtningar av flöden körs på serversidan i
+`src/lib/radar/sync.ts`, `referralsSync.ts`, `offersSync.ts`, `promotionsSync.ts` och
+`intelSync.ts`.
+
+Alla Radar-slutpunkter returnerar `404` när `RADAR_ENABLED` är avstängt (se
+[Flagga](#flag-radar_enabled-default-off) ovan), och rutternas felsvar behandlas genom
+`buildErrorBody()`/`sanitizeErrorMessage()` enligt den kodarkivövergripande regeln för felsanering
+(`docs/security/ERROR_SANITIZATION.md`).
+
+### Autentisering
+
+Alla Radar-slutpunkter kräver autentisering via `isAuthenticated()`
+(`src/shared/utils/apiAuth.ts`) — en sessionscookie för kontrollpanelen eller en
+API-nyckel med hanteringsomfång, samma spärr som skyddar resten av `/api/settings/*`.
+Kontrollen som ger `404` när flaggan är avstängd körs alltid **före** autentiseringskontrollen,
+så en installation där `RADAR_ENABLED` är avstängt förblir byte-identisk (ingen
+autentiseringsuppmaning bara för att få veta att gränssnittet inte finns). När flaggan
+är aktiverad får en oautentiserad begäran `401` innan någon läsning från eller
+skrivning till databasen sker.
+
+`GET /api/free-tier/summary` tillhandahåller katalogen för kostnadsnivån som används av kontrollpanelen.
+En aktuell Radar-överlagring är tillgänglig för alla anropare. Versionskatalogen används
+som reserv när en aktuell överlagring inte är tillgänglig.
+De befintliga totalsummorna och `perModel` respekterar `?excludeTosAvoid=1`. Instansens
+användning och återstående tokens är endast tillgängliga med autentisering.
+
+- `source` ger katalogens `kind` (`release` eller `radar`), `version`,
+  `generatedAt` och `servedAt` i UTC. För en release är `version` `null` och
+  `generatedAt` är releasekatalogens bearbetningsdatum.
+- `realTokens` räknar berättigade återkommande tokens, där varje delad kvot räknas en gång,
+  med ToS-`avoid`-poster undantagna. `socialGatedTokens` visar den separata totalen
+  bakom sociala spärrar. Båda använder den levererade katalogen och tillämpar de offentliga
+  huvudreglerna oavsett frågefilter.
+- `rowSum` innehåller metoden `row-sum-v1`, `liveTokens`, `retiredTokens`,
+  `totalTokens` och `retiredShare`. Den summerar återkommande kvoter rad för rad, inklusive
+  berättigade avslutade erbjudanden. `rowSumSource` identifierar källan eller
+  releaseberäkningen. En saknad eller inkompatibel feedmetod använder releaseberäkningen.
+  Klienter bör visa radsumman bredvid `realTokens` endast när `rowSumSource`
+  matchar `source.kind`.
+- `priceReference` är `{ yearlyUsd, lifetimeUsd, checkedAt }` när den levererade Radar-feeden
+  innehåller en giltig referens. Annars är den `null`. `checkedAt` använder
+  `YYYY-MM-DD`.
+- Varje `perModel`-rad innehåller `inRelease` för medlemskap i den levererade katalogen
+  över gratismodeller och `routable` för leverantörsmedlemskap i det lokala registret.
+- `activePromotions` visar `{ tokens, count, nextExpiry, asOf }` från den lokala
+  kampanjcachen. Den är `null` när Radar är inaktiverat eller cachen inte är tillgänglig.
+  Behörighetsreglerna finns under [Kampanjer](#promotions).
+
+### Så skickar du in ett kampanjtips
+
+Använd [Radars formulär för kampanjtips på GitHub](https://github.com/cheaper-inference/OmniRoute/issues/new?template=promotion_lead.yml)
+för att berätta om ett leverantörserbjudande. Ange leverantörens namn, länken till erbjudandet på den
+egna webbplatsen och vad erbjudandet omfattar. Om leverantören inte har någon erbjudandesida länkar du
+till startsidan och förklarar i detaljfältet var du såg erbjudandet.
+
+Lägg till slutdatumet om du känner till det, var du såg erbjudandet och en separat källänk om du
+har en. Fyll i båda bekräftelserna. Kryssrutan för belöning är valfri.
+Fälten för hänvisningslänk och villkor för hänvisningsprogram är båda valfria och offentliga.
+
+En person granskar varje tips innan något erbjudande publiceras.
+
+### Policy för erbjudandeklubben
+
+1. Ett inlägg är ett tips, inte ett bevis. Vi kontrollerar varje erbjudande innan det hamnar på listan. Om vi hittar det på leverantörens egen webbplats får det märket "Verifierat" och datumet då vi kontrollerade det. Om vi inte hittar det där kan det ändå hamna på listan, markerat som inte verifierat.
+2. Detta tas med: registreringskrediter, återkommande krediter, tidsbegränsade kampanjer, modeller som är gratis under en begränsad tid, bonusar från en leverantörs officiella hänvisningsprogram och erbjudanden som vi själva har förhandlat fram.
+3. Detta tas aldrig med: koder från tredje part, delade nycklar, förkortade länkar, länkar utanför leverantörens domän, knep med flera konton, kryphål i faktureringen, erbjudanden om att "ansluta din plånbok" och allt som kräver programvara från tredje part. Endast riktiga erbjudanden. Inga knep.
+4. Vissa länkar är hänvisningslänkar. De flesta är våra. Om du föreslår ett erbjudande som vi godkänner och skickar din egen hänvisningslänk tillsammans med det visar vi din länk för det erbjudandet i 7 dagar, så länge programmets villkor tillåter offentlig publicering. Därefter återgår erbjudandet till vår länk eller den officiella sidan. Varje hänvisningslänk har texten "Hänvisningslänk" bredvid knappen, med den officiella länken bredvid. Vi listar endast hänvisningsprogram vars villkor tillåter offentlig publicering.
+5. Kampanjer ändrar inte våra siffror för gratistokens. Så länge en kampanj är aktiv visas den som ett märkt tillägg ovanpå det officiella antalet och försvinner när kampanjen löper ut. Endast kampanjer där leverantören anger tokens räknas med i detta tillägg. Dollarbelopp i krediter förblir dollarbelopp.
+6. Boten hittar endast erbjudanden. En person godkänner varje erbjudande, ett i taget. En bot tar endast bort ett erbjudande när det löper ut eller när sidan vi kontrollerade ligger nere två gånger i rad.
+7. Som standard sparar vi inte namnet, användarnamnet eller texten från den som skickade in ett tips. Vill du ha en belöning? Markera rutan i tipsformuläret, lägg till din hänvisningslänk eller gör båda. Den första personen som skickar in ett erbjudande som visar sig vara giltigt får en belöning när erbjudandet publiceras. En hänvisningslänk du skickar finns kvar på erbjudandet i 7 dagar (se punkt 4), och det programmet betalar för registreringar via länken går till dig. Båda hänvisningsfälten är offentliga, precis som resten av ärendet.
+8. Vem som helst kan markera ett erbjudande som "Fungerar" eller "Avslutat". Antalen visas på kortet och börjar om varje gång vi kontrollerar erbjudandet igen. Tre eller fler röster på "Avslutat" som är fler än rösterna på "Fungerar" flyttar erbjudandet längst fram i våra kontroller och lägger till en notis om "Vi kontrollerar". Röster tar aldrig bort ett erbjudande. Vi sparar inte vem som röstade. En röst behåller endast ett förvrängt ID, och gränsen mot missbruk lagrar en förvrängd form av din IP-adress i 10 minuter.
+
+## Kampanjer
+
+Öppna **Kampanjer** i Radar för att se erbjudanden från det signerade
+`GET /v1/promotions/latest`-flödet. Instrumentpanelens sida är
+`/dashboard/radar/offers`. Den döljer poster efter deras sluttid och visar start- och
+slutdatum när flödet tillhandahåller dem.
+
+Varje kort listar villkoren, inklusive begränsningar som ett obligatoriskt kort eller
+telefonnummer. Erbjudanden som endast är tillgängliga i en leverantörs verktyg har märket
+**Endast i verktyget**. Kort visar **Verifierat på leverantörens sida** eller
+**Inte verifierat** baserat på `verified`.
+Kontrolldatumet visas separat efter **Kontrollerat på leverantörens sida den** eller
+**Kontrollerat manuellt den**, beroende på kontrollmetoden.
+Krediter som anges i dollar visas i dollar.
+När ett kort har en hänvisningslänk visas **Hänvisningslänk** bredvid **Registrera dig**.
+Länken **Officiell sida (ingen hänvisning)** finns bredvid den.
+
+Webbläsaren läser `GET /api/radar/promotions` för att läsa in den lokala cachen. Den kan
+begära en uppdatering via `POST /api/radar/promotions/sync`. `syncRadarPromotions()` hämtar
+flödet efter godkännande och verifierar signaturen innan nyttolasten tolkas och cachas.
+Den timvisa schemaläggaren uppdaterar kampanjcachen när den är minst sex timmar gammal.
+En identisk flödesversion uppdaterar hämtningstiden. En misslyckad uppdatering lämnar cachen
+tillgänglig.
+
+`GET /api/free-tier/summary` räknar aktiva kampanjer separat i `activePromotions`.
+Ett erbjudande kvalificerar sig om det har startat, har ett framtida slutdatum, tillhandahåller
+API-token och inte har några begränsningar. Summan omfattar dagliga, månatliga och
+engångsbelopp för token. Dagliga belopp använder 30 dagar. För varje leverantör tar summan
+det största kvalificerade beloppet. Båda verifieringsstatusarna kan kvalificera sig. Den
+återkommande siffran, `rowSum` och `socialGatedTokens` beräknas från gratiskatalogen.
+
+## Radar Intel, supportermärke och CLI
+
+Intel är en signerad artefakt på `GET /v1/intel/latest`. Det slutna `RadarIntelFeedSchema` accepterar
+endast ELO-rankningar som ägs av Radar och har härletts av den privata kuratorn från bekräftade jämförelser, samt faktabaserade
+skillnader i katalogens ålder/antal som härletts från signerade katalogögonblicksbilder. Metoden är fast med
+initial rating 1000 och K=32. En tom rankning är giltig när ingen jämförelse har bekräftats; klienten
+skapar aldrig en sådan själv.
+
+`syncRadarIntel()` laddar ner det offentliga flödet efter opt-in och verifierar de exakta
+svarsbyte med Ed25519 före schemavalidering. En nyare version ersätter den lokala ögonblicksbilden, och en version med samma nummer uppdaterar endast hämtningstiden. Ett uppströms-
+`404` returnerar `{ status: "unpublished" }` och rensar Intel-cachen. Andra HTTP-fel
+bevarar cachen. Huvudsidan för Radar visar Intel-länken när den lokala statusen
+anger att en tillgänglig cache finns. Om `/dashboard/radar/intel` öppnas direkt visas
+det tomma läget när ingen ögonblicksbild är tillgänglig.
+
+Märket `radar-supporter` uppmärksammar tidiga Radar-supporter. Befintliga utmärkelser
+förblir registrerade. Radar-synkronisering utfärdar inte längre märket.
+
+CLI:t exponerar `omniroute radar status` och `omniroute radar sync`. Båda kommunicerar
+med det lokala OmniRoute-API:t. `status` läser `GET /api/radar/status`. `sync` skickar
+en `POST /api/radar/sync-all` och skriver ut resultatet för varje flöde.
+
+---
+
+## Hänvisningslänkar (kostnadsfria krediter)
+
+Radar synkroniserar hänvisningslänkar från det fristående flödet `GET /v1/referrals/latest` enligt
+sitt eget schema. Flödet är öppet utan en GitHub-stjärna.
+
+```ts
+// GET /v1/referrals/latest response body (Ed25519-signerad, samma fixerade nyckel som
+// katalogflödet):
+{
+  feed: "omniroute-radar-referrals",
+  schemaVersion: 1,
+  generatedAt: string,           // ISO — deterministiskt: max(updatedAt) över hänvisnings-
+                                  // länkar, så två identiska förfrågningar producerar exakt
+                                  // samma signerade byteföljd/signatur
+  referrals: {
+    fixed: RadarReferralWithDisclosure[],
+    campaigns: RadarReferralWithDisclosure[],
+  },
+}
+// RadarReferralWithDisclosure utökar RadarReferral med valfria upplysningsfält.
+```
+
+Brödtexten innehåller inget `tier`-fält. Svarshuvudet `x-omniroute-feed-tier` är
+källan för den levererade nivån
+(`referralsSync.ts::syncRadarReferrals`); ett frånvarande/okänt huvud degraderar till
+`"community"`, det minst privilegierade antagandet. `RadarReferralsFeedSchema`
+(`src/lib/radar/referralsFeedSchema.ts`) validerar hela brödtexten. Båda listorna använder
+`RadarReferralWithDisclosureSchema`, som utökar `RadarReferralSchema` med valfria
+fälten `officialUrl`, `userBenefit`, `projectBenefit` och `termsUrl`. Parsern ignorerar
+ett felaktigt valfritt fält och behåller resten av posten. Varje hänvisnings-URL måste använda HTTPS.
+
+Fältet `referrals` som tidigare bäddades in i katalogen på `RadarFeedSchema`
+(`feedSchema.ts`) behålls för bakåtkompatibilitet med redan cachade katalogflöden, men `getRadarReferrals()`
+läser det inte längre — se [Accessor](#accessor) nedan.
+
+### Synkronisering
+
+`syncRadarReferrals()` (`src/lib/radar/referralsSync.ts`) är den ENDA modulen
+som hanterar nätverket för hänvisningar och följer exakt samma kontrakt som `syncRadar()`: flagga av
+→ `disabled`; opt-in false → `opt_out`; hämtar `${RADAR_FEED_URL}/v1/referrals/latest`
+(samma `RADAR_FEED_URL`/`RADAR_FEED_PUBKEY`-överskrivningar för forkade versioner som för katalogen), verifierar
+Ed25519-signaturen över de exakta svarsbyteföljderna (`verifyFeedBytes`), validerar mot
+`RadarReferralsFeedSchema` och cachar i tabellen
+`radar_referrals_cache` (migreringen `142_radar_referrals_cache.sql`) — en tabell som är helt separat från
+katalogens `radar_feed_cache`. En gräns på 10 MB för svar och ett `generatedAt`-golv avvisar ett
+inkommande flöde som är äldre än det cachade, vilket skyddar mot uppspelning av en äldre signerad
+artefakt. En identisk tidsstämpel accepteras: servern ger avsiktligt community- och livevarianterna
+av hänvisningen samma deterministiska `generatedAt`, så den signerade nyttolasten
+och den levererade nivån kan ändras utan att den underliggande länkuppsättningen ändras. Kastar aldrig undantag
+— returnerar alltid ett statusobjekt; fel innehåller aldrig en stackspårning
+i `reason`.
+
+Två utlösare håller hänvisningscachen aktuell, båda oberoende av katalogens egen
+24-timmarsintervall:
+
+- **Synkronisering vid läsning** — efter opt-in anropar `GET /api/radar/referrals` `syncRadarReferrals()`
+  inline när cachen saknas eller är minst `REFERRALS_STALE_MS` gammal (6 timmar,
+  `shouldSyncReferralsOnRead()`), innan svaret skickas. Det är detta som gör att fasta
+  länkar är "alltid aktuella" vid nästa laddning av instrumentpanelen, utan att behöva vänta på någon
+  bakgrundstimer.
+- **Synkronisering vid schemalagd sidokörning** — `radarSchedulerTick()` (`scheduler.ts`) utvärderar
+  hänvisningarnas inaktualitet separat vid samma timvisa tick som används för katalogen och anropar
+  `syncRadarReferrals()` när det behövs. Detta körs oavsett om katalogen själv skulle synkroniseras
+  vid den ticken och påverkar aldrig formen på `RadarTickResult` (endast en bästa-försök-sidoeffekt,
+  fel ignoreras).
+
+### Åtkomstfunktion
+
+`src/lib/radar/index.ts` exporterar två skrivskyddade åtkomstfunktioner. De returnerar tomma resultat
+när flaggan är av, synkroniseringen saknar samtycke eller cachen saknas eller är ogiltig.
+
+- `getRadarReferrals()` läser fasta länkar och kampanjer från `radar_referrals_cache`
+  och validerar dem med `RadarReferralsFeedSchema`. `filterLiveCampaigns()` behåller kampanjer
+  utan slutdatum samt de vars `validUntil` ligger i framtiden. En kampanj tas bort från svaret
+  vid sluttiden.
+- `getDefaultReferralFor(provider)` → hänvisningen i `fixed` med `isDefault: true` för
+  den providern, eller `null`. Den tittar endast på `fixed` — en kampanj används aldrig som en providers
+  "standardlänk".
+
+Den faktiska regeln för "vilken hänvisning som är standard för en provider" finns i
+`findDefaultReferral()` (`src/lib/radar/referrals.ts`), en liten ren funktion **utan
+DB-import** — den kan importeras säkert i en `"use client"`-komponent. `getRadarReferrals`/
+`getDefaultReferralFor` (i `index.ts`) tar in `@/lib/db/radar` och förblir därför server-only;
+provider-instrumentpanelen importerar `referrals.ts` direkt i stället för `index.ts` (se nedan)
+för att undvika att paketera `better-sqlite3` i webbläsaren.
+
+### `GET /api/radar/referrals`
+
+Följer exakt samma kontrollordning som alla andra Radar-rutter: `RADAR_ENABLED` av →
+`404` (kontrolleras först, byteidentisk tröghet); ej autentiserad → `401`; annars
+utlöser den en synkronisering vid läsning (se ovan) när cachen är inaktuell och returnerar sedan
+`200` med `{ fixed, campaigns, tier }` — `tier` kommer direkt från den (eventuellt nyss uppdaterade)
+cacheraden och är endast informativ. Proxyar aldrig feed-servern direkt — ruttens egen
+källkod innehåller inget `fetch(`-anrop; nätverket används endast inuti `syncRadarReferrals()`,
+samma princip med endast lokal cache som för `/api/radar/catalog`.
+
+### Instrumentpanelens gränssnitt — fliken "Free credits" på `/dashboard/radar`
+
+Återanvänder den befintliga Radar-sidan (`src/app/(dashboard)/dashboard/radar/page.tsx`) som en
+andra flik i stället för en ny rutt — mindre routing-/i18n-yta för en funktion som är en variant
+av data som sidan redan hämtar. När användaren har valt opt-in erbjuder flikraden
+**Catalog** (befintlig tabell) och **Free credits**:
+
+- Kort vars `requiredAction` börjar med `Referral link · Prefer no referral?` visar
+  **Hänvisningslänk** bredvid **Registrera dig**, med **Officiell sida (utan hänvisning)** bredvid.
+  Den officiella länken är primär när `userBenefit` saknas eller är `null`. Programvillkor
+  har en egen länk när den är tillgänglig.
+- Kort vars åtgärd börjar med `No referral ·` visar endast den officiella länken. Äldre
+  kort visar sina befintliga instruktioner och en länk för **Hämta krediter**.
+- Kampanjer visar slutdatumet när det finns. Länkar öppnas i en ny flik med `noopener noreferrer`.
+
+### Leverantörshuvud
+
+Leverantörens namn länkar till den officiella webbplatsen. När en hänvisning är tillgänglig
+visar `ReferralDisclosure` **Hänvisningslänk** bredvid **Registrera dig**. Den officiella sidan
+är den primära åtgärden. Programvillkor har en egen länk när den är tillgänglig.
+
+`ProviderDetailPageClient` läser den fasta listan från `GET /api/radar/referrals`.
+En Radar-post tillhandahåller länkarna i sidhuvudet när dess `kind` är `fixo`,
+`isDefault` är true, `referralDisclosureOf(requiredAction)` returnerar `"referral"` och
+`officialUrl` finns. Dess officiella URL och hänvisning har företräde framför katalogens länkar.
+
+Om ingen Radar-post uppfyller villkoren använder `resolveProviderHeaderLinks()` katalogens
+`website` och valfria `referral`. Detta omfattar ett inaktiverat Radar, synkronisering utan
+samtycke, en tom cache och en leverantör utan någon standardhänvisning.
+Äldre sponsorlänkar använder katalogens URL.
+
+`ProviderSchema` validerar det valfria fältet `referral` i leverantörskonstanter:
+
+- `url` är HTTPS-URL:en för hänvisningen.
+- `userBenefitKey` är en nyckel i de engelska UI-meddelandena eller `null`.
+- `termsUrl` är den obligatoriska HTTPS-URL:en till programvillkoren.
+
+## Så här hostar du ett feed själv
+
+En fork eller självhostare som vill ha full kontroll över katalogen kan köra sin egen feed-tjänst utan att ändra klientkoden:
+
+1. Tillhandahåll en `GET /v1/catalog/latest`-endpoint som returnerar en JSON-body som uppfyller
+   `RadarFeedSchema` (`src/lib/radar/feedSchema.ts`) — toppnivåfälten
+   `feed: "omniroute-radar"`, `schemaVersion: 2`, `version`, `tier`, `providers`, `models`,
+   `quirks` och `totals`. Respektera `x-omniroute-radar-schema: 2`; en övergångskompatibel server
+   bör förfrågningar utan den som standard hänvisa till en separat signerad v1-artifact.
+2. Signera de exakta svarsbytesen med ett Ed25519-nyckelpar och returnera den base64-kodade
+   signaturen i svarshuvudet `x-omniroute-feed-signature`.
+3. Sätt `RADAR_FEED_URL` till den nya bas-URL:en och `RADAR_FEED_PUBKEY` till motsvarande
+   publika nyckel (base64-DER SPKI eller PEM) — se
+   [referensen för miljövariabler](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting).
+4. När Radar-skärmarna är aktiverade, välj att delta via `POST /api/radar/settings` (`{ optIn: true }`).
+
+Inga andra kodändringar krävs — `verifyFeedBytes()` hämtar automatiskt åsidosättningen
+(`getFeedPublicKeys()` i `src/lib/radar/pinnedKeys.ts`), och versionsjämförelse,
+schemavalidering och sammanslagningsregler tillämpas identiskt på en självhostad feed.
+
+Hänvisningslänkar (se [Hänvisningslänkar (gratis krediter)](#referral-links-free-credits)
+ovan) är en separat, valfri artifact: en fork som endast tillhandahåller `/v1/catalog/latest`
+fungerar fortfarande fullt ut — `syncRadarReferrals()` degraderar till `{ status: "error" }` vid en `404`
+från `/v1/referrals/latest`, och cachen förblir helt enkelt tom, så
+`GET /api/radar/referrals` fortsätter att returnera `{ fixed: [], campaigns: [], tier: null }`
+i stället för att resten av sidan misslyckas. Om du även vill erbjuda hänvisningslänkar,
+tillhandahåll `GET /v1/referrals/latest` som uppfyller `RadarReferralsFeedSchema`
+(`src/lib/radar/referralsFeedSchema.ts`) och signera den med samma Ed25519-nyckelpar som
+katalogfeeden.
+
+Kampanjer använder den valfria `GET /v1/promotions/latest`-artefakten. Tillhandahåll det format
+som accepteras av `parseRadarPromotionsFeed()` i `src/lib/radar/promotionsSchema.ts`.
+Sätt svarshuvudet `x-omniroute-feed-tier` till `live` och signera de exakta bytesen
+med samma nyckel.
+
+Intel är valfritt på samma sätt. En självhostare kan tillhandahålla `GET /v1/intel/latest` med
+`RadarIntelFeedSchema` (`src/lib/radar/intelFeedSchema.ts`) och signera de exakta bytesen med
+den delade Ed25519-nyckeln. En `404` från denna endpoint rensar den lokala Intel-cachen.
+
+---
+
+## Relaterad dokumentation
+
+- [`docs/security/ERROR_SANITIZATION.md`](../security/ERROR_SANITIZATION.md) — mönstret för
+  felsvar som `/api/radar/*`-rutterna följer.
+- [`docs/reference/ENVIRONMENT.md`](../reference/ENVIRONMENT.md#27-radar-feed-self-hosting)
+  — referens för `RADAR_FEED_URL` / `RADAR_FEED_PUBKEY`.

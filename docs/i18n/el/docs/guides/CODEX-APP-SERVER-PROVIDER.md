@@ -1,0 +1,79 @@
+# OpenAI Codex — App-Server provider (`codex-app-server`) (Ελληνικά)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇹 [am](../../../am/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇦 [ar](../../../ar/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇦🇿 [az](../../../az/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇬 [bg](../../../bg/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇩 [bn](../../../bn/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇦 [bs](../../../bs/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇨🇿 [cs](../../../cs/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇩🇰 [da](../../../da/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇩🇪 [de](../../../de/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇸 [es](../../../es/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇪🇪 [et](../../../et/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇷 [fa](../../../fa/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇫🇮 [fi](../../../fi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇫🇷 [fr](../../../fr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇪 [ga](../../../ga/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [gu](../../../gu/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [ha](../../../ha/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇱 [he](../../../he/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [hi](../../../hi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇭🇷 [hr](../../../hr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇭🇺 [hu](../../../hu/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇦🇲 [hy](../../../hy/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇩 [id](../../../id/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [ig](../../../ig/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇹 [it](../../../it/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇯🇵 [ja](../../../ja/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇬🇪 [ka](../../../ka/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇭 [km](../../../km/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [kn](../../../kn/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇷 [ko](../../../ko/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇹 [lt](../../../lt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇻 [lv](../../../lv/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [ml](../../../ml/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [mr](../../../mr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇾 [ms](../../../ms/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇹 [mt](../../../mt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇲🇲 [my](../../../my/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇵 [ne](../../../ne/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇱 [nl](../../../nl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇴 [no](../../../no/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [or](../../../or/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [pa](../../../pa/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇭 [phi](../../../phi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇱 [pl](../../../pl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇹 [pt](../../../pt/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇴 [ro](../../../ro/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇺 [ru](../../../ru/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇱🇰 [si](../../../si/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇰 [sk](../../../sk/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇮 [sl](../../../sl/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇷🇸 [sr](../../../sr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇸🇪 [sv](../../../sv/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇰🇪 [sw](../../../sw/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [ta](../../../ta/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇮🇳 [te](../../../te/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇭 [th](../../../th/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇷 [tr](../../../tr/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇵🇰 [ur](../../../ur/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇺🇿 [uz](../../../uz/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇻🇳 [vi](../../../vi/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇳🇬 [yo](../../../yo/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/guides/CODEX-APP-SERVER-PROVIDER.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/guides/CODEX-APP-SERVER-PROVIDER.md)
+
+---
+
+OmniRoute εκθέτει** δυο** τρόποι χρήσης OpenAI Codex:
+
+| Προμηθευτής            | Πώς μιλάει στο OpenAI                                                                                                                                                                        | Προειδοποίηση χρήσης                                                          |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| **`codex`**            | Επαναλαμβάνει το διακριτικό ChatGPT/OpenAI OAuth απευθείας στο Responses API                                                                                                                 | **Ναί** — η επίσημη συνεδρία δεν είναι εξουσιοδοτημένη για χρήση proxy/router |
+| **`codex-app-server`** | Οδηγεί το**Codex CLI's δικό `codex app-server`** πάνω από JSON-RPC/WebSocket; το CLI κατέχει και ανανεώνει το OAuth του (`~/.codex/auth.json`) ακριβώς όπως μια διαδραστική συνεδρία `codex` | **Οχι** — OmniRoute δεν επαναλαμβάνει ποτέ ένα διακριτικό στο API             |
+
+Επειδή `codex-app-server` δεν επαναλαμβάνει ποτέ ένα διακριτικό, δεν φέρει την προειδοποίηση σχετικά με τη χρήση της επανάληψης περιόδου λειτουργίας. Απαιτεί α**Codex CLI προσβάσιμο στον διαμορφωμένο διακομιστή εφαρμογής URL** , και ότι CLI πρέπει να είναι** συνδεδεμένος** .
+
+---
+
+## 1. Αρχιτεκτονική
+
+```
+┌─ OmniRoute app ─────────────────┐        ┌─ codex-app-server sidecar ─────────┐
+│  CodexAppServerExecutor          │  WS    │  codex app-server                   │
+│  ws://codex-app-server:1456 ─────┼───────▶│  --listen ws://0.0.0.0:1456         │
+│  (+ capability token)            │  JSON  │  --ws-auth capability-token         │
+│                                  │  RPC   │  self-manages OpenAI OAuth          │
+└──────────────────────────────────┘        │  (~/.codex/auth.json, auto-refresh) │
+        │ shares (compose volumes)           └─────────────────────────────────────┘
+        ▼
+  codex-appserver-token   → the WS capability token (both mount it)
+  codex-appserver-home    → ~/.codex (auth.json written by the dashboard,
+                             read by the sidecar's codex app-server)
+```
+
+- Το πλαϊνό αμάξι ακούει** μόνο** στο εσωτερικό δίκτυο σύνθεσης (`ws://codex-app-server:1456`) πίσω από ένα διακριτικό ικανότητας. Είναι** ποτέ** δημοσιευθεί στον οικοδεσπότη ή στο διαδίκτυο.
+- Το πλαϊνό αυτοκίνητο χρησιμοποιεί `omniroute:cli-no-docker`, κατασκευασμένο από τον στόχο `runner-cli-no-docker`, ο οποίος περιλαμβάνει το Codex CLI.
+
+## 2. Εκκίνηση
+
+```bash
+# Εκκινήστε τη στοίβα ΜΕ το προφίλ sidecar του codex app-server:
+docker compose --profile base --profile codex-app-server up -d
+# (podman: podman compose --profile base --profile codex-app-server up -d)
+```
+
+Το sidecar δημιουργεί το διακριτικό δυνατότητας WS κατά την πρώτη εκκίνηση (στον
+κοινόχρηστο τόμο `codex-appserver-token`) και η εφαρμογή διαβάζει το ίδιο διακριτικό
+μέσω του `OMNIROUTE_CODEX_APPSERVER_WS_TOKEN_FILE`. Δεν απαιτείται χειροκίνητη
+ρύθμιση του διακριτικού.
+
+## 3. Συνδέστε τη σύνδεση +
+
+1. Στον πίνακα εργαλείων, προσθέστε μια σύνδεση για**OpenAI Codex (Διακομιστής εφαρμογών)** . Δεν απαιτείται κλειδί ή διακριτικό API (είναι ένας πάροχος χωρίς εξουσιοδότηση — το sidecar κατέχει auth).
+2. Αν το Codex CLI του πλαϊνού αυτοκινήτου είναι** δεν έχετε συνδεθεί ακόμα** , ο έλεγχος υγείας της σύνδεσης αναφέρει _"εκτελείται αλλά δεν είναι συνδεδεμένος"_ (όχι κόκκινο σφάλμα ελέγχου ταυτότητας). Χρήση** Συνδεθείτε με ChatGPT** : εκτελεί την τυπική συσκευή Codex -OAuth στο πρόγραμμα περιήγησής σας και, στη συνέχεια, εγγράφει `~/.codex/auth.json` στον κοινόχρηστο τόμο μέσω** Εφαρμογή auth** (η ίδια σύνδεση εξυπηρετεί και τους παρόχους `codex` και `codex-app-server` ).
+3. Μόλις συνδεθείτε, ο έλεγχος υγείας γίνεται πράσινος (επαληθεύει και τα δύο `/readyz`** και** `account/read` — δηλ. επάνω _and_ έλεγχος ταυτότητας) και ενεργοποιεί την εργασία.
+
+Ο πίνακας εργαλείων δεν ξεκλειδώνει ποτέ ένα υγιές υπάρχον `~/.codex/auth.json` — και γράφει μόνο όταν το αρχείο απουσιάζει ή το διακριτικό του είναι μπαγιάτικο (πάντα λαμβάνεται αντίγραφο ασφαλείας).
+
+## 4. Σενάρια ανάπτυξης
+
+- **Διαχειριστής με ήδη πιστοποιημένο Codex CLI** — προσαρτήστε το `~/.codex` του
+  κεντρικού υπολογιστή σας στο sidecar (`codex-appserver-home`) και παραλείψτε το
+  βήμα σύνδεσης.
+- **Δημόσιος χρήστης χωρίς το codex εγκατεστημένο τοπικά** — δεν έχει σημασία:
+  το sidecar διαθέτει το CLI. Ο χρήστης πραγματοποιεί έλεγχο ταυτότητας μόνο
+  μέσω του πίνακα ελέγχου.
+- **OmniRoute σε φυσικό μηχάνημα (χωρίς sidecar, με codex στον κεντρικό
+  υπολογιστή)** — κατευθύνετε το `OMNIROUTE_CODEX_APPSERVER_WS` στο δικό σας
+  `codex app-server` και βεβαιωθείτε ότι έχει γίνει είσοδος στο codex του
+  κεντρικού υπολογιστή· η υπόδειξη «το codex δεν είναι εγκατεστημένο»
+  εμφανίζεται εάν λείπει το εκτελέσιμο αρχείο.
+
+## 5. Οικιακή έξοδος / έξοδος UDP (πρόσθετη επιλογή διαχειριστή, δεν παρέχεται)
+
+Το γενικό sidecar παραπάνω δρομολογεί την εξερχόμενη κίνηση μέσω του κανονικού
+δικτύου του container. Ένας διαχειριστής που χρειάζεται η κίνηση του Codex να
+εξέρχεται μέσω **οικιακού κόμβου εξόδου** (π.χ. ενός sidecar TUN tailscale που
+μεταφέρει TCP + UDP/QUIC) το εκτελεί ως ξεχωριστή παράκαμψη compose· σκόπιμα
+**δεν** αποτελεί μέρος του παρεχόμενου προφίλ `codex-app-server`. Ανατρέξτε στο
+εσωτερικό εγχειρίδιο λειτουργιών για αυτήν τη ρύθμιση.

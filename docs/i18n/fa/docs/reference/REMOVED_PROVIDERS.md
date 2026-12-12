@@ -1,0 +1,61 @@
+# Providers removed at their operator's request (فارسی)
+
+🌐 **Languages:** 🇺🇸 [English](../../../../reference/REMOVED_PROVIDERS.md) · 🇪🇹 [am](../../../am/docs/reference/REMOVED_PROVIDERS.md) · 🇸🇦 [ar](../../../ar/docs/reference/REMOVED_PROVIDERS.md) · 🇦🇿 [az](../../../az/docs/reference/REMOVED_PROVIDERS.md) · 🇧🇬 [bg](../../../bg/docs/reference/REMOVED_PROVIDERS.md) · 🇧🇩 [bn](../../../bn/docs/reference/REMOVED_PROVIDERS.md) · 🇧🇦 [bs](../../../bs/docs/reference/REMOVED_PROVIDERS.md) · 🇨🇿 [cs](../../../cs/docs/reference/REMOVED_PROVIDERS.md) · 🇩🇰 [da](../../../da/docs/reference/REMOVED_PROVIDERS.md) · 🇩🇪 [de](../../../de/docs/reference/REMOVED_PROVIDERS.md) · 🇬🇷 [el](../../../el/docs/reference/REMOVED_PROVIDERS.md) · 🇪🇸 [es](../../../es/docs/reference/REMOVED_PROVIDERS.md) · 🇪🇪 [et](../../../et/docs/reference/REMOVED_PROVIDERS.md) · 🇫🇮 [fi](../../../fi/docs/reference/REMOVED_PROVIDERS.md) · 🇫🇷 [fr](../../../fr/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇪 [ga](../../../ga/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [gu](../../../gu/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇬 [ha](../../../ha/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇱 [he](../../../he/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [hi](../../../hi/docs/reference/REMOVED_PROVIDERS.md) · 🇭🇷 [hr](../../../hr/docs/reference/REMOVED_PROVIDERS.md) · 🇭🇺 [hu](../../../hu/docs/reference/REMOVED_PROVIDERS.md) · 🇦🇲 [hy](../../../hy/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇩 [id](../../../id/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇬 [ig](../../../ig/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇹 [it](../../../it/docs/reference/REMOVED_PROVIDERS.md) · 🇯🇵 [ja](../../../ja/docs/reference/REMOVED_PROVIDERS.md) · 🇬🇪 [ka](../../../ka/docs/reference/REMOVED_PROVIDERS.md) · 🇰🇭 [km](../../../km/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [kn](../../../kn/docs/reference/REMOVED_PROVIDERS.md) · 🇰🇷 [ko](../../../ko/docs/reference/REMOVED_PROVIDERS.md) · 🇱🇹 [lt](../../../lt/docs/reference/REMOVED_PROVIDERS.md) · 🇱🇻 [lv](../../../lv/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [ml](../../../ml/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [mr](../../../mr/docs/reference/REMOVED_PROVIDERS.md) · 🇲🇾 [ms](../../../ms/docs/reference/REMOVED_PROVIDERS.md) · 🇲🇹 [mt](../../../mt/docs/reference/REMOVED_PROVIDERS.md) · 🇲🇲 [my](../../../my/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇵 [ne](../../../ne/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇱 [nl](../../../nl/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇴 [no](../../../no/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [or](../../../or/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [pa](../../../pa/docs/reference/REMOVED_PROVIDERS.md) · 🇵🇭 [phi](../../../phi/docs/reference/REMOVED_PROVIDERS.md) · 🇵🇱 [pl](../../../pl/docs/reference/REMOVED_PROVIDERS.md) · 🇵🇹 [pt](../../../pt/docs/reference/REMOVED_PROVIDERS.md) · 🇧🇷 [pt-BR](../../../pt-BR/docs/reference/REMOVED_PROVIDERS.md) · 🇷🇴 [ro](../../../ro/docs/reference/REMOVED_PROVIDERS.md) · 🇷🇺 [ru](../../../ru/docs/reference/REMOVED_PROVIDERS.md) · 🇱🇰 [si](../../../si/docs/reference/REMOVED_PROVIDERS.md) · 🇸🇰 [sk](../../../sk/docs/reference/REMOVED_PROVIDERS.md) · 🇸🇮 [sl](../../../sl/docs/reference/REMOVED_PROVIDERS.md) · 🇷🇸 [sr](../../../sr/docs/reference/REMOVED_PROVIDERS.md) · 🇸🇪 [sv](../../../sv/docs/reference/REMOVED_PROVIDERS.md) · 🇰🇪 [sw](../../../sw/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [ta](../../../ta/docs/reference/REMOVED_PROVIDERS.md) · 🇮🇳 [te](../../../te/docs/reference/REMOVED_PROVIDERS.md) · 🇹🇭 [th](../../../th/docs/reference/REMOVED_PROVIDERS.md) · 🇹🇷 [tr](../../../tr/docs/reference/REMOVED_PROVIDERS.md) · 🇺🇦 [uk-UA](../../../uk-UA/docs/reference/REMOVED_PROVIDERS.md) · 🇵🇰 [ur](../../../ur/docs/reference/REMOVED_PROVIDERS.md) · 🇺🇿 [uz](../../../uz/docs/reference/REMOVED_PROVIDERS.md) · 🇻🇳 [vi](../../../vi/docs/reference/REMOVED_PROVIDERS.md) · 🇳🇬 [yo](../../../yo/docs/reference/REMOVED_PROVIDERS.md) · 🇨🇳 [zh-CN](../../../zh-CN/docs/reference/REMOVED_PROVIDERS.md) · 🇹🇼 [zh-TW](../../../zh-TW/docs/reference/REMOVED_PROVIDERS.md)
+
+---
+
+برخی سرویسها در OmniRoute یکپارچه شدند و بعداً، به درخواست افرادی که آنها را اداره
+میکنند، حذف شدند. این صفحه سابقهای ماندگار از آن حذفها است. تنها هدف آن جلوگیری از
+بازگشت تصادفی آنها است: مشارکتکنندهای که یک فورک قدیمی، یک بسته npm کششده،
+یک ایشوی بایگانیشده یا درخواستی برای «بازیابی ارائهدهنده X» پیدا میکند، به یک مرجع نیاز دارد که بگوید **دوباره
+اضافه نکنید**.
+
+این صفحه فهرستی از سرویسهای ازکارافتاده یا متوقفشده **نیست**. آنها در
+[`FREE_TIERS.md`](FREE_TIERS.md) («حذفشده / بدون سطح رایگان») پیگیری میشوند و اگر سرویس
+بازگردد، آنها نیز میتوانند بازگردند. موارد زیر فقط با اجازه کتبی اپراتوری که در
+درخواست نام برده شده است میتوانند بازگردند و پیوند آن اجازه باید در ورودی مربوطه درج شود.
+
+## خطمشی
+
+1. **درخواست حذف از سوی اپراتور سرویس پذیرفته میشود، نه مذاکره.** OmniRoute
+   به هیچ سرویس بالادستی وابسته نیست. وقتی اپراتور یک سرویس درخواست میکند که
+   یکپارچهسازی حذف شود، حذف میشود؛ چه آن یکپارچهسازی از API رسمی استفاده کرده باشد و چه نکرده باشد.
+2. **«حذفشده» یعنی از تمام بخشهایی که تحت کنترل OmniRoute هستند.** اجراکننده، ورودی رجیستری، شناسه و نام مستعار
+   ارائهدهنده، فهرست مدلها، نقاط پایانی، متغیرهای محیطی، آیکون، کارتهای داشبورد،
+   مرجع تولیدشده ارائهدهنده، `FREE_TIERS.md`، مرجع محیط، شمارشهای README،
+   نسخههای آینهای `llm.txt`، تستهای اختصاصی و اسنپشاتهای طلایی، نظرات کد، موارد CHANGELOG
+   (همراه با تطبیق ثبتشده؛ `config/release/changelog-reconciliations.json` را ببینید)،
+   یادداشتهای GitHub Releases، ویکی و ایشوها، گفتوگوها و درخواستهای کشش GitHub که
+   موضوعشان آن ارائهدهنده بوده است (ایشوها و گفتوگوها حذف میشوند؛ عنوان درخواستهای کشش تغییر میکند،
+   توضیحاتشان جایگزین و رشته گفتوگو قفل میشود، زیرا GitHub نمیتواند درخواستهای کشش را حذف کند).
+3. **هرگز بدون اجازه کتبی، ورودی موجود در این صفحه را دوباره اضافه نکنید.** این شامل
+   بازگرداندن شناسه یا نام مستعار به هر کاتالوگ ارائهدهنده، افزودن دامنهها به یک اجراکننده،
+   پذیرفتن PR مشارکتکنندهای که آن را «بازیابی» میکند، افزودن آن به کاتالوگ مدلهای رایگان، یا
+   مستندسازی روشی دستی برای دسترسی به آن از طریق OmniRoute نیز میشود. چنین PRها و ایشوهایی را با
+   پیوندی به این صفحه ببندید.
+4. **ورودی را مختصر نگه دارید.** فقط مواردی را ثبت کنید که بازبین برای تشخیص
+   اضافهشدن مجدد نیاز دارد: شناسهها، دامنهها، تاریخها و درخواست کششی که حذف را انجام داده است.
+   نحوه عملکرد یکپارچهسازی را توضیح ندهید.
+5. **محافظ رگرسیون `tests/unit/removed-providers-blocklist.test.ts` است.** اگر
+   هرکدام از شناسهها یا دامنههای زیر دوباره در کاتالوگهای ارائهدهندگان، نگاشت اجراکننده یا
+   منابع رجیستری ارائهدهندگان ظاهر شوند، این تست شکست میخورد. شناسههای جدید را در همان PR که
+   یک ردیف به اینجا اضافه میکند، به آن تست بیفزایید.
+
+## ثبت نام کنید
+
+| حذف شد     | شناسه ارائه دهنده | نام مستعار | دامنه ها                                                          | درخواست شده توسط                                                                                                     | حذف PR                                                              | یادداشت ها                                                                                                                                                                                                                                                                                                                                                                                        |
+| ---------- | ----------------- | ---------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 2026-08-12 | `puter`           | `pu`       | `puter.com`                                                       | صاحب پوتر (نریمان جلوه)                                                                                              | [#10210](https://github.com/cheaper-inference/OmniRoute/pull/10210) | ارائه دهنده کلید API. Migration `152_remove_puter_provider.sql` پیکربندی ذخیره شده را پاک می کند.                                                                                                                                                                                                                                                                                                 |
+| 2026-09-02 | `theoldllm`       | `tllm`     | `theoldllm.com`, `theoldllm.vercel.app`                           | اپراتور خدمات (ایمیل پشتیبانی)                                                                                       | [#12440](https://github.com/cheaper-inference/OmniRoute/pull/12440) | ارائه دهنده بدون کلید درخواست کتبی دریافت شده 2026-08-30. مسائل اختصاصی و بحث حذف شد، PRs باز عنوان شد.                                                                                                                                                                                                                                                                                           |
+| 2026-09-21 | `gemini-business` | `gembiz`   | `business.gemini.google`                                          | تصمیم مالک پروژه (مسئله [#14217](https://github.com/cheaper-inference/OmniRoute/issues/14217) )                      | [#14467](https://github.com/cheaper-inference/OmniRoute/pull/14467) | ارائه دهنده وب مبتنی بر کوکی Google نقطه پایانی `BardFrontendService/StreamGenerate` را که مجری هدف قرار داده بود بازنشسته کرد. جایگزینی (`biz-discoveryengine.googleapis.com` `widgetStreamAssist`، Bearer JWT bootstrapped از `__Secure-C_SES`/`csesidx`) نمیتواند بدون یک حساب زنده Gemini Enterprise/Workspace ساخته یا تأیید شود، که پروژه آن را ندارد. بازنشسته به جای بازنویسی تایید نشده. |
+| 2026-09-21 | `suno`            | `suno`     | `studio-api.suno.ai`, `studio-api-prod.suno.com`                  | تصمیم مالک پروژه (`#14224`)                                                                                          | [#14468](https://github.com/cheaper-inference/OmniRoute/pull/14468) | ارائه دهنده تأیید کوکی، نه حذف اپراتور. `studio-api.suno.ai` معلق شد (503); میزبان زنده به یک تبادل Clerk JWT به اضافه یک وابستگی پرداختی برای حل hCaptcha نیاز دارد که OmniRoute ترجیح داد برای یک ارائه دهنده موسیقی اضافه نکند. `kie/suno-v4.0` و `kie/suno-v3.5` (kie.ai-hosted) تحت تأثیر قرار نگرفته و پشتیبانی می شوند.                                                                    |
+| 2026-10-10 | `opencode`        | `oc`       | `opencode.ai/zen/v1` (سطح رایگان؛ میزبان مشترک با `opencode-zen`) | حذف پیشگیرانه (تصمیم مالک پروژه)، احترام به درخواست حذف عمومی اپراتور OpenCode به پروژه بالادستی 9 روتر (19-09-2026) | [#16310](https://github.com/cheaper-inference/OmniRoute/pull/16310) | فقط ارائه دهنده بدون کلید "OpenCode Free" حذف می شود. `opencode-zen` و `opencode-go` تأیید شده، همه مدلهای کاتالوگ Zen و قراردادهای درخواستی آنها، ادغام مشتری OpenCode و `@omniroute/opencode-plugin*` باقی میمانند. Migration `207_remove_opencode_free_provider.sql` اتصالات قدیمی را با یک کلید API به Zen منتقل می کند و پیکربندی بدون کلید را پاک می کند.                                   |
+
+## افزودن یک ورودی
+
+هنگامی که یک درخواست حذف جدید می رسد:
+
+1. تأیید کنید که درخواست از طرف اپراتور سرویس (آدرس پشتیبانی آنها یا دامنه ای که آنها کنترل می کنند) آمده است و پیام را به صورت خصوصی نگه دارید.
+2. ادغام را به دنبال چک لیست در مورد 2 خط مشی حذف کنید. [#12440](https://github.com/cheaper-inference/OmniRoute/pull/12440) به عنوان مرجع برای ارائه دهنده بدون کلید و [#10210](https://github.com/cheaper-inference/OmniRoute/pull/10210) برای ارائه دهنده کلید API با اتصالات ذخیره شده استفاده کنید (یک مهاجرت اضافه کنید).
+3. یک ردیف به جدول بالا و شناسه ها را به `tests/unit/removed-providers-blocklist.test.ts` در همان PR اضافه کنید.
+4. پس از ادغام PR ، به اپراتور پاسخ دهید و موارد حذف شده را فهرست کنید و آنچه OmniRoute نمیتوان تغییر داد (نسخههای npm و Docker قبلاً منتشر شده، تاریخچه git، فورکهای شخص ثالث).

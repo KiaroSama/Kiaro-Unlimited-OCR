@@ -1,0 +1,46 @@
+"use client";
+
+import { useTranslations } from "next-intl";
+import Icon from "@/shared/components/Icon";
+import Button from "@/shared/components/Button";
+import Card from "@/shared/components/Card";
+import { useCopyToClipboard } from "@/shared/hooks/useCopyToClipboard";
+import { buildClaudeDiscoverySettingsSnippet } from "@/shared/services/claudeCliConfig";
+
+/**
+ * ClaudeGatewayOnboardingBlock — the copy-paste `settings.json` fragment that points
+ * Claude Code at this OmniRoute with gateway model discovery enabled.
+ *
+ * Sits next to ClaudeCcDiscoveryInfoButton on the Claude tool card: that button explains
+ * the discovery-alias gate and links to the flag, this block gives the operator the exact
+ * config to paste. The key is never rendered — a placeholder goes in its slot, because
+ * this card is shown before a key is necessarily chosen and a real key in copyable text
+ * is an easy way to leak one into a screenshot or a pasted snippet.
+ */
+export default function ClaudeGatewayOnboardingBlock({ baseUrl }: { baseUrl: string }) {
+  const t = useTranslations("cliTools");
+  const { copied, copy } = useCopyToClipboard();
+
+  const snippet = buildClaudeDiscoverySettingsSnippet({
+    baseUrl,
+    apiKeyPlaceholder: t("ccOnboardingKeyPlaceholder"),
+  });
+
+  return (
+    <Card.Section>
+      <div className="mb-2 flex items-center justify-between gap-2">
+        <span className="text-xs font-medium text-text-main">{t("ccOnboardingTitle")}</span>
+        <Button variant="outline" size="sm" onClick={() => void copy(snippet)} className="gap-1">
+          <Icon name={copied ? "check" : "content_copy"} size={14} />
+          {copied ? t("ccOnboardingCopied") : t("ccOnboardingCopy")}
+        </Button>
+      </div>
+
+      <pre className="overflow-x-auto rounded-md bg-bg-subtle p-2 font-mono text-xs leading-relaxed text-text-main">
+        {snippet}
+      </pre>
+
+      <p className="mt-2 text-xs text-text-muted">{t("ccOnboardingWindowNote")}</p>
+    </Card.Section>
+  );
+}
