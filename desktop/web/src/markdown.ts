@@ -11,5 +11,6 @@ export const renderMarkdown = (target: HTMLElement, source: string) => {
       'ul','ol','li','pre','code','hr','table','thead','tbody','tr','th','td','span','sup','sub'],
     ALLOWED_ATTR: [], ALLOW_DATA_ATTR: false, ALLOW_ARIA_ATTR: false, RETURN_DOM_FRAGMENT: true,
   });
-  target.replaceChildren(fragment);
+  // Clear the previous page if DOMPurify cannot parse the new output.
+  target.replaceChildren(fragment ?? document.createDocumentFragment());
 };
