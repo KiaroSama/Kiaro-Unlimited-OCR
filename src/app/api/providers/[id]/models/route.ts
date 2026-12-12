@@ -1941,19 +1941,16 @@ export async function GET(
           forceRefresh: refresh,
         });
         if (cliModels.models.length > 0) {
-          // The CLI lists only per-effort variants; the bare id of each family
-          // it offers is the row a harness picks its own effort from.
+          // The CLI lists only the variants this account can use right now and drops
+          // whole families on lower plans (the app still shows them as "Paid Pro").
+          // Offer the static catalog too, so those rows exist and the runtime refusal
+          // can explain the plan instead of the model simply being absent.
           const cliIds = new Set(cliModels.models.map((model) => model.id));
-          const enabledIds = [...cliIds].filter((id) => !id.endsWith("-disabled"));
-          const bareModels = staticModels.filter(
-            (model) =>
-              !cliIds.has(model.id) &&
-              enabledIds.some((listed) => listed.startsWith(`${model.id}-`))
-          );
+          const restModels = staticModels.filter((model) => !cliIds.has(model.id));
           return buildApiDiscoveryResponse(
             toDiscoveryModels([
               ...cliModels.models,
-              ...bareModels.map((model) => ({ id: model.id, name: model.name })),
+              ...restModels.map((model) => ({ id: model.id, name: model.name })),
             ])
           );
         }

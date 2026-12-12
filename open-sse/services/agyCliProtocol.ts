@@ -264,6 +264,28 @@ export function configModelSelection(
   };
 }
 
+/**
+ * Which models the session advertised when the request names none of them.
+ *
+ * The router lists a plan-locked family (Antigravity's "Paid Pro" rows) anyway,
+ * so a request for one has to be refused with that reason; agy's own
+ * `set_model` would only say it does not know the id. Null means "cannot
+ * judge": no model config, or an older agy that advertises none.
+ */
+export function unadvertisedModel(options: unknown, model: string): string[] | null {
+  const config = configSelect(options, "model");
+  if (!config) return null;
+  const values = selectValues(config.options);
+  if (!values.length) return null;
+  const known = values.some(
+    (option) =>
+      option.value === model ||
+      model.startsWith(`${option.value}-`) ||
+      option.value.startsWith(`${model}-`)
+  );
+  return known ? null : values.map((option) => option.value);
+}
+
 /** The advertised effort nearest to the one asked for. */
 export function closestEffort(effort: string, levels: string[]): string {
   if (!levels.length) return effort;

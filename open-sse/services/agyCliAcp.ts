@@ -72,6 +72,7 @@ import {
   systemAppend,
   transcriptTokens,
   turnFailure,
+  unadvertisedModel,
   userTurnParts,
   type PromptPart,
 } from "./agyCliProtocol.ts";
@@ -707,6 +708,16 @@ export class AgyAcpProcess implements BridgePeer {
     if (target && (await this.applyConfig(target, force))) {
       this.currentModel = model;
       return;
+    }
+    if (!this.configMethodUnsupported) {
+      const offered = unadvertisedModel(this.configOptions, model);
+      if (offered) {
+        throw new AgyTurnError(
+          `agy: this account's plan does not include ${model} (paid-plan restriction). The account offers: ${offered.slice(0, 10).join(", ")}.`,
+          404,
+          true
+        );
+      }
     }
     // An older agy has no session/set_config_option; the documented
     // session/set_model is the only route, and it carries no effort.
