@@ -685,6 +685,11 @@ export class AgyAcpProcess implements BridgePeer {
     this.currentModel = typeof models.currentModelId === "string" ? models.currentModelId : null;
     this.configOptions = Array.isArray(session?.configOptions) ? session.configOptions : [];
     this.outputOverride = null;
+    // `initialize` only advertises tier support (a boolean); the account's plan
+    // itself rides on the session result, so the badge has no other source.
+    const sessionMeta = isRecord(session?._meta) ? session._meta : {};
+    const sessionAntigravity = isRecord(sessionMeta.antigravity) ? sessionMeta.antigravity : {};
+    this.accountTier = readAgyAccountTier(sessionAntigravity.tier) ?? this.accountTier;
 
     if (this.options.model) {
       await this.selectModel(
