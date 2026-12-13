@@ -245,6 +245,17 @@ export function configModelSelection(
   const values = selectValues(config.options);
   const requested = selection?.model || model;
   const exact = values.find((option) => option.value === requested);
+  const effort = selection?.effort;
+  const variants = exact
+    ? []
+    : values.filter(
+        ({ value }) =>
+          value.startsWith(`${requested}-`) &&
+          EFFORT_ORDER.includes(value.slice(requested.length + 1))
+      );
+  const variant = effort
+    ? variants.find(({ value }) => value === `${requested}-${effort}`)
+    : (variants.find(({ value }) => value === config.currentValue) ?? variants[0]);
   const prefixed = values
     .filter(
       (option) =>
@@ -252,7 +263,7 @@ export function configModelSelection(
         EFFORT_ORDER.includes(model.slice(option.value.length + 1))
     )
     .sort((a, b) => b.value.length - a.value.length)[0];
-  const target = exact || prefixed;
+  const target = exact || variant || prefixed;
   if (!target) return null;
   const suffix = model.startsWith(`${target.value}-`) ? model.slice(target.value.length + 1) : "";
   return {
@@ -264,24 +275,16 @@ export function configModelSelection(
   };
 }
 
-/**
- * Which models the session advertised when the request names none of them.
- *
- * The router lists a plan-locked family (Antigravity's "Paid Pro" rows) anyway,
- * so a request for one has to be refused with that reason; agy's own
- * `set_model` would only say it does not know the id. Null means "cannot
- * judge": no model config, or an older agy that advertises none.
- */
+// A missing or empty selector on older CLIs cannot establish model availability.
 export function unadvertisedModel(options: unknown, model: string): string[] | null {
   const config = configSelect(options, "model");
   if (!config) return null;
   const values = selectValues(config.options);
   if (!values.length) return null;
   const known = values.some(
-    (option) =>
-      option.value === model ||
-      model.startsWith(`${option.value}-`) ||
-      option.value.startsWith(`${model}-`)
+    ({ value }) =>
+      value === model ||
+      EFFORT_ORDER.some((level) => model === `${value}-${level}` || value === `${model}-${level}`)
   );
   return known ? null : values.map((option) => option.value);
 }

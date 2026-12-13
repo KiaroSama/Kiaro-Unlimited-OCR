@@ -406,6 +406,74 @@ test("#11824: syncing account A's model catalog must not route account B's gemin
   assert.equal(mitmMappings["gemini-3.7-flash-high"], "antigravity/gemini-3.7-flash-tiered");
 });
 
+test("a late import from a previous ACP home leaves the new catalog alone", async () => {
+  const providerId = "agy-acp";
+  const connection = await providersDb.createProviderConnection({
+    provider: providerId,
+    name: "Reconnected",
+    authType: "none",
+    providerSpecificData: { agyHome: "bbbbbbbb", agyStorage: "file" },
+  });
+  const connectionId = String(connection.id);
+  const current = [{ id: "gemini-4-neon", name: "Neon" }];
+  const stale = [{ id: "gemini-4-hydrogen", name: "Hydrogen" }];
+  await modelsDb.replaceSyncedAvailableModelsForConnection(
+    providerId,
+    connectionId,
+    current,
+    "bbbbbbbb"
+  );
+  await assert.rejects(
+    importManagedModels({
+      providerId,
+      connectionId,
+      mode: "merge",
+      fetchedModels: stale,
+      expectedAgyHome: "aaaaaaaa",
+    }),
+    { status: 409 }
+  );
+  await assert.rejects(
+    modelsDb.replaceCustomModels(providerId, stale, {
+      agyProfile: { connectionId, home: "aaaaaaaa" },
+    }),
+    { status: 409 }
+  );
+  await assert.rejects(
+    modelsDb.replaceSyncedAvailableModelsForConnection(providerId, connectionId, stale, "aaaaaaaa"),
+    { status: 409 }
+  );
+  const saved = await modelsDb.getSyncedAvailableModelsForConnection(providerId, connectionId);
+  assert.deepEqual(
+    saved.map((model) => model.id),
+    ["gemini-4-neon"]
+  );
+  assert.deepEqual(await modelsDb.getCustomModels(providerId), []);
+});
+
+test("ACP import trusts the CLI list without treating the registry as an account offer", async () => {
+  const { toDiscoveryModels } = await import("../../open-sse/services/agyCliModels.ts");
+  const connection = await providersDb.createProviderConnection({
+    provider: "agy-acp",
+    authType: "none",
+    name: "ACP",
+  });
+  const fetchedModels = toDiscoveryModels(
+    [{ id: "gemini-3.5-flash", name: "Listed by CLI" }],
+    [{ id: "gemini-3.5-flash-low", name: "Old catalog only" }]
+  );
+  const { discoveredModels } = await importManagedModels({
+    providerId: "agy-acp",
+    connectionId: String(connection.id),
+    mode: "merge",
+    fetchedModels,
+  });
+  assert.deepEqual(
+    discoveredModels.map((model) => model.id),
+    ["gemini-3.5-flash"]
+  );
+});
+
 test("ultra import prunes manual rows the Hermes catalog no longer lists", async () => {
   const connection = await providersDb.createProviderConnection({
     provider: "google-ai-ultra-hermes",

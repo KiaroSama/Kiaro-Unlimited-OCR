@@ -251,7 +251,7 @@ test("an unadvertised model selects nothing, so the caller's choice is not faked
   assert.equal(configModelSelection([], "gemini-3.8-flash"), null);
 });
 
-test("a family the plan lacks is reported with the offered models", () => {
+test("a missing family is reported with the offered models", () => {
   const offered = unadvertisedModel(configOptions, "gemini-4-neon-high");
   assert.deepEqual(offered, ["gemini-4-argon", "gemini-3.8-flash"]);
   // A bare id is that family's entry: the advertised base stands in for it.

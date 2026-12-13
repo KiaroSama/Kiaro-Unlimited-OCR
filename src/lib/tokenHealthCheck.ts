@@ -19,6 +19,10 @@ import { getCachedProviderConnectionById } from "@/lib/db/readCache";
 import { getSettings } from "@/lib/db/settings";
 import { resolveGuardedProxyConfig } from "@/lib/tokenHealthCheckProxyGuard";
 import * as tokenRefresh from "@omniroute/open-sse/services/tokenRefresh.ts";
+import {
+  AGY_SIGN_IN_REQUIRED,
+  requiresAgySignIn,
+} from "@omniroute/open-sse/services/agyCliPlatform.ts";
 import { createProviderLimiter } from "@/lib/providerConcurrencyLimiter";
 import { ROTATION_LOCK_GROUP } from "@omniroute/open-sse/services/refreshSerializer.ts";
 import { isTransientRefreshError } from "@omniroute/open-sse/services/tokenRefresh/transientError.ts";
@@ -43,9 +47,6 @@ import { waitForGoogleRefreshSlot } from "@/lib/tokenHealthGoogleGap";
 
 const LOG_PREFIX = "[HealthCheck]";
 
-// Every sweep revisits each connection; the refresh-unsupported skip is a permanent
-// property of the provider, so it is announced once per connection per process.
-const refreshUnsupportedLogged = new Set<string>();
 const TRUE_ENV_VALUES = new Set(["1", "true", "yes", "on"]);
 const TICK_MS = 60 * 1000; // sweep interval: every 60 seconds (restored — #7719 dropped the const but kept two call sites)
 const DEFAULT_BATCH_SIZE = 20;
@@ -531,9 +532,7 @@ export async function sweep(): Promise<number> {
       // #11488: web-cookie rows (auth_type 'cookie') were never swept — a dead
       // cookie stayed "active" until a live request failed against it.
       ...(await getProviderConnections({ authType: "cookie" })),
-      // CLI-owned rows (`none`) hold no token but still belong in the sweep: the
-      // stamp is what gives them their first status instead of a permanent "error".
-      ...(await getProviderConnections({ authType: "none" })),
+      ...(await getProviderConnections({ provider: "agy-acp", authType: "none" })),
     ];
 
     if (!connections || connections.length === 0) return 0;
@@ -771,21 +770,30 @@ export async function checkConnection(conn: any) {
   }
 
   if (!tokenRefresh.supportsTokenRefresh(conn.provider)) {
+    const stale = conn.provider === "agy-acp" && requiresAgySignIn(conn);
+    const lastCheck = Date.parse(conn.lastHealthCheckAt ?? "");
+    if (
+      (!stale || conn.errorCode === "agy_acp_cli_signed_out") &&
+      Date.now() - lastCheck < intervalMin * 60_000
+    )
+      return;
     const now = new Date().toISOString();
-    // A row that never got a status (fresh CLI-owned connection) reads as "error" in the
-    // dashboard; nothing here is failing, so stamp it connected on first sight.
     const patch: Record<string, unknown> = { lastHealthCheckAt: now };
-    if (!conn.testStatus) patch.testStatus = "active";
-    await updateProviderConnection(conn.id, patch);
-    const skipKey = `${conn.provider}:${conn.id}`;
-    if (!refreshUnsupportedLogged.has(skipKey)) {
-      refreshUnsupportedLogged.add(skipKey);
-      const reason =
-        conn.provider === "agy-acp" ? "the agy CLI owns the sign-in" : "refresh unsupported";
-      log(
-        `${LOG_PREFIX} Skipping ${conn.provider}/${getConnectionLogLabel(conn)} (${reason}; announced once)`
-      );
+    if (stale) {
+      patch.testStatus = "error";
+      patch.lastError = AGY_SIGN_IN_REQUIRED;
+      patch.lastErrorAt = now;
+      patch.errorCode = "agy_acp_cli_signed_out";
+    } else if (
+      !conn.testStatus &&
+      conn.provider === "agy-acp" &&
+      conn.providerSpecificData?.agyHome
+    ) {
+      patch.testStatus = "active";
     }
+    await updateProviderConnection(conn.id, patch, {
+      expectedProviderSpecificData: conn.provider === "agy-acp" ? getPsd(conn) : undefined,
+    });
     return;
   }
 

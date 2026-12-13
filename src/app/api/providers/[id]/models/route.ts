@@ -29,6 +29,7 @@ import {
 import { mergeModelsWithCustomPrecedence } from "@/lib/providers/modelMetadataPrecedence";
 import { addModelsSuffix } from "@/lib/providers/validation/urlHelpers";
 import { getCachedProviderConnectionById } from "@/lib/db/readCache";
+import { expectedAgyHome, StaleAgyHomeError } from "@/lib/db/providers/agyAccountHome";
 import { resolveProxyForProvider } from "@/lib/db/proxies";
 import { resolveProxyForConnection } from "@/lib/db/settings";
 import {
@@ -69,6 +70,10 @@ import {
 } from "@omniroute/open-sse/services/githubCopilotModels.ts";
 import { fetchKiroAvailableModels } from "@omniroute/open-sse/services/kiroModels.ts";
 import { readAgyCliModels, toDiscoveryModels } from "@omniroute/open-sse/services/agyCliModels.ts";
+import {
+  AGY_SIGN_IN_REQUIRED,
+  requiresAgySignIn,
+} from "@omniroute/open-sse/services/agyCliPlatform.ts";
 import { isAgyAcpConnection } from "@omniroute/open-sse/services/agyTransport.ts";
 import { resolveClineModels } from "@omniroute/open-sse/services/clinepassModels.ts";
 import {
@@ -419,7 +424,7 @@ export async function GET(
     try {
       // Ultra's registry IS its catalog (Hermes' hardcoded ids); a synced snapshot
       // taken from an older discovery must not replace it or the drift re-imports.
-      const usesRegistryCatalog = provider === "google-ai-ultra-hermes";
+      const usesRegistryCatalog = provider === "google-ai-ultra-hermes" || provider === "agy-acp";
       const allSynced =
         usesCuratedModelsOnly || isDotHoosh || usesRegistryCatalog
           ? []
@@ -570,7 +575,8 @@ export async function GET(
       const discoveredModels = await persistNonEmptyDiscoveredModels(
         provider,
         connectionId,
-        models
+        models,
+        expectedAgyHome(connection)
       );
       if (discoveredModels.length > 0) {
         // #6976 — merge curated embedding/rerank specialty entries (e.g.
@@ -1909,6 +1915,19 @@ export async function GET(
     }
 
     if (provider === "antigravity" || provider === "agy" || provider === "agy-acp") {
+      if (provider === "agy-acp" && requiresAgySignIn(connection)) {
+        const local =
+          request.headers.get(AUTHZ_HEADER_PEER_LOCALITY) === "loopback" &&
+          !isModelSyncLocalSpawnDenied(request);
+        const reason = local
+          ? AGY_SIGN_IN_REQUIRED
+          : "agy model discovery requires a local request";
+        return (
+          buildLocalCatalogResponse(reason, false, {
+            failure: { code: local ? "AGY_ACP_CLI_SIGNED_OUT" : "LOCALITY_REFUSED" },
+          }) ?? errorResponse(local ? 409 : 403, reason)
+        );
+      }
       const cachedResponse = maybeReturnCachedDiscovery();
       if (cachedResponse) return cachedResponse;
 
@@ -1941,18 +1960,7 @@ export async function GET(
           forceRefresh: refresh,
         });
         if (cliModels.models.length > 0) {
-          // The CLI lists only the variants this account can use right now and drops
-          // whole families on lower plans (the app still shows them as "Paid Pro").
-          // Offer the static catalog too, so those rows exist and the runtime refusal
-          // can explain the plan instead of the model simply being absent.
-          const cliIds = new Set(cliModels.models.map((model) => model.id));
-          const restModels = staticModels.filter((model) => !cliIds.has(model.id));
-          return buildApiDiscoveryResponse(
-            toDiscoveryModels([
-              ...cliModels.models,
-              ...restModels.map((model) => ({ id: model.id, name: model.name })),
-            ])
-          );
+          return await buildApiDiscoveryResponse(toDiscoveryModels(cliModels.models, staticModels));
         }
         return buildResponse({
           provider,
@@ -2849,6 +2857,7 @@ export async function GET(
 
     return buildApiDiscoveryResponse(allModels);
   } catch (error) {
+    if (error instanceof StaleAgyHomeError) return errorResponse(409, sanitizeErrorMessage(error));
     if (error instanceof StaleCodexOperationError) {
       return errorResponse(409, error.message);
     }

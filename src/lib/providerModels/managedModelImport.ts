@@ -37,12 +37,7 @@ type JsonRecord = Record<string, unknown>;
 
 // Providers whose model list is the account's own live catalog (agy family + Hermes):
 // their rows exist only to mirror what the account offers, never manual definitions.
-const LIVE_CATALOG_PROVIDERS = new Set([
-  "agy",
-  "agy-acp",
-  "antigravity",
-  "google-ai-ultra-hermes",
-]);
+const LIVE_CATALOG_PROVIDERS = new Set(["agy", "agy-acp", "antigravity", "google-ai-ultra-hermes"]);
 
 export type ManagedModelImportMode = "merge" | "sync";
 
@@ -286,12 +281,14 @@ export async function importManagedModels({
   fetchedModels,
   mode,
   previousSyncedAvailableModels: previousSyncedAvailableModelsInput,
+  expectedAgyHome,
 }: {
   providerId: string;
   connectionId: string;
   fetchedModels: unknown;
   mode: ManagedModelImportMode;
   previousSyncedAvailableModels?: SyncedAvailableModel[];
+  expectedAgyHome?: string;
 }) {
   const previousModels = (await getCustomModels(providerId)) as JsonRecord[];
   const previousSyncedAvailableModels =
@@ -425,7 +422,11 @@ export async function importManagedModels({
       supportsTools?: boolean;
       supportsVideo?: boolean;
     }>,
-    { allowEmpty: true }
+    {
+      allowEmpty: true,
+      agyProfile:
+        expectedAgyHome === undefined ? undefined : { connectionId, home: expectedAgyHome },
+    }
   )) as JsonRecord[];
   preserveRemovedCustomModelCompat(providerId, removedCustomModels);
 
@@ -434,7 +435,8 @@ export async function importManagedModels({
     syncedAvailableModels = await replaceSyncedAvailableModelsForConnection(
       providerId,
       connectionId,
-      discoveredModels
+      discoveredModels,
+      expectedAgyHome
     );
   }
 

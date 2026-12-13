@@ -102,7 +102,11 @@ async function requestUsage(connectionId: string): Promise<GoogleAiUltraQuota | 
   // Tokens live in the row's own (decrypted) columns; providerSpecificData is the
   // fallback some imported connections use.
   const pick = (rowValue: unknown, psdValue: unknown) =>
-    typeof rowValue === "string" && rowValue ? rowValue : typeof psdValue === "string" && psdValue ? psdValue : null;
+    typeof rowValue === "string" && rowValue
+      ? rowValue
+      : typeof psdValue === "string" && psdValue
+        ? psdValue
+        : null;
   const credentials = (force: boolean) => ({
     connectionId,
     accessToken: pick(row.accessToken, psd.accessToken),
@@ -110,9 +114,7 @@ async function requestUsage(connectionId: string): Promise<GoogleAiUltraQuota | 
     expiresAt: force
       ? 0
       : ((row.tokenExpiresAt ?? row.expiresAt ?? psd.tokenExpiresAt ?? psd.expiresAt) as
-          | string
-          | number
-          | null),
+          string | number | null),
     providerSpecificData: psd,
   });
 

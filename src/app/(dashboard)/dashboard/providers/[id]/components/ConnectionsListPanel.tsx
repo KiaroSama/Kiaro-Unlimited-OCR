@@ -546,11 +546,7 @@ export default function ConnectionsListPanel({
                     : undefined
                 }
                 onRefreshToken={
-                  // agy-acp is CLI-owned: the row's tokens belong to `agy`, so the
-                  // button only looks live and a click would just fail.
-                  conn.authType === "oauth" && providerId !== "agy-acp"
-                    ? () => handleRefreshToken(conn.id)
-                    : undefined
+                  conn.authType === "oauth" ? () => handleRefreshToken(conn.id) : undefined
                 }
                 isRefreshing={refreshingId === conn.id}
                 onApplyCodexAuthLocal={

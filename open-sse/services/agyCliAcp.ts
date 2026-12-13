@@ -83,7 +83,7 @@ import {
   renderInitialPromptParts,
   type AgyMessage,
 } from "./agyPromptRender.ts";
-import { agySpawnSpec, childEnv, windowsTreeKill } from "./agyCliPlatform.ts";
+import { agySpawnSpec, childEnv, currentHome, windowsTreeKill } from "./agyCliPlatform.ts";
 import {
   BridgeToolCatalog,
   closeControlServer,
@@ -296,7 +296,6 @@ export class AgyAcpProcess implements BridgePeer {
   private configMethodUnsupported = false;
   private outputOverride: { id: string; previous: string } | null = null;
   private agentVersion: string | null = null;
-  /** The plan agy reports for this account, from `initialize`'s `_meta`. */
   private accountTier: AgyAccountTier | null = null;
   private supportsImages = false;
   private supportsAudio = false;
@@ -646,6 +645,13 @@ export class AgyAcpProcess implements BridgePeer {
     this.resumeSupported = sessionCapabilities.resume === true;
   }
 
+  private readSessionTier(session: JsonRecord | null): void {
+    // Some CLIs only advertise a boolean tier capability during initialization.
+    const meta = isRecord(session?._meta) ? session._meta : {};
+    const account = isRecord(meta.antigravity) ? meta.antigravity : {};
+    this.accountTier = readAgyAccountTier(account.tier) ?? this.accountTier;
+  }
+
   /**
    * Create the session this process will run, once, with the caller's system
    * prompt when it is allowed to carry one.
@@ -685,11 +691,7 @@ export class AgyAcpProcess implements BridgePeer {
     this.currentModel = typeof models.currentModelId === "string" ? models.currentModelId : null;
     this.configOptions = Array.isArray(session?.configOptions) ? session.configOptions : [];
     this.outputOverride = null;
-    // `initialize` only advertises tier support (a boolean); the account's plan
-    // itself rides on the session result, so the badge has no other source.
-    const sessionMeta = isRecord(session?._meta) ? session._meta : {};
-    const sessionAntigravity = isRecord(sessionMeta.antigravity) ? sessionMeta.antigravity : {};
-    this.accountTier = readAgyAccountTier(sessionAntigravity.tier) ?? this.accountTier;
+    this.readSessionTier(session);
 
     if (this.options.model) {
       await this.selectModel(
@@ -706,10 +708,27 @@ export class AgyAcpProcess implements BridgePeer {
     selection?: { model?: string; effort?: string } | null,
     force = false
   ): Promise<void> {
-    if (!force && this.currentModel === model) return;
     const target = this.configMethodUnsupported
       ? null
       : configModelSelection(this.configOptions, model, selection);
+    if (
+      !target &&
+      selection?.effort &&
+      !this.configMethodUnsupported &&
+      configModelSelection(this.configOptions, model)
+    ) {
+      throw new AgyTurnError(
+        `agy: the CLI does not offer the requested effort for ${model} on this connection.`,
+        400,
+        true
+      );
+    }
+    if (
+      !force &&
+      this.currentModel === model &&
+      (!target || target.config.currentValue === target.value)
+    )
+      return;
     if (target && (await this.applyConfig(target, force))) {
       this.currentModel = model;
       return;
@@ -717,9 +736,6 @@ export class AgyAcpProcess implements BridgePeer {
     if (!this.configMethodUnsupported) {
       const offered = unadvertisedModel(this.configOptions, model);
       if (offered) {
-        // The CLI's own list is narrower than the app's: an OAuth sign-in only
-        // exposes Hydrogen whatever the plan, so "not in the list" is not the
-        // same as "not on the plan" and the text must not claim it is.
         throw new AgyTurnError(
           `agy: the agy CLI does not offer ${model} on this connection (the Antigravity app may). The CLI offers: ${offered.slice(0, 10).join(", ")}.`,
           404,
@@ -1271,6 +1287,7 @@ export class AgyAcpProcess implements BridgePeer {
         setupTimeoutMs()
       );
       if (!isRecord(session)) throw new Error("empty session/resume result");
+      this.readSessionTier(session);
       this.sessionId = sessionId;
       this.hasSentFirstTurn = true;
       const models = isRecord(session.models) ? session.models : {};
@@ -1382,10 +1399,12 @@ export function processKey(parts: {
   conversationId: string;
   agyPath: string;
   model?: string | null;
+  home?: string | null;
 }): string {
+  const { connectionId, conversationId, agyPath, model, home } = parts;
   return crypto
     .createHash("sha256")
-    .update([parts.connectionId, parts.conversationId, parts.agyPath, parts.model || ""].join("\0"))
+    .update([connectionId, conversationId, agyPath, model || "", home || ""].join("\0"))
     .digest("hex");
 }
 
@@ -1422,6 +1441,7 @@ export async function runAgyPrompt(request: AgyPromptRequest): Promise<AgyTurnRe
     conversationId: request.conversationId || crypto.randomUUID(),
     agyPath,
     model: request.model,
+    home: currentHome(),
   });
 
   const existing = reuseInstance(key, request);
